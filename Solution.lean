@@ -57,7 +57,12 @@ theorem interval_in_closure_of_single_turan_densities :
   refine ⟨a, b, hab, hsub.trans (closure_mono ?_)⟩
   rintro x ⟨m, F, hF, rfl⟩
   refine ⟨m, F.edges, F.uniform, hF, ?_⟩
-  simpa only [extremalEdgeCount_eq F, RGraph.extremalDensity] using
-    (RGraph.tendsto_turanDensity hF)
+  have normalized :
+      (fun n : ℕ => (extremalEdgeCount r F.edges n : ℝ) / (n.choose r : ℝ)) =
+        F.extremalDensity := by
+    funext n
+    simp only [extremalEdgeCount_eq F, RGraph.extremalDensity]
+  rw [normalized]
+  exact RGraph.tendsto_turanDensity hF
 
 end SingleSpectrum
