@@ -21,31 +21,31 @@ set_option maxHeartbeats 0
 
 namespace SingleSpectrum.C5Certificate.Block0
 
-private def factorData_row0 : LookupTree Int :=
+def factorData_row0 : LookupTree Int :=
   (.node 1 (.leaf (-60)) (.leaf 74))
 
 def factorData : LookupTree (LookupTree Int) :=
   (.leaf factorData_row0)
 
-private def gramData_row0 : LookupTree Int :=
+def gramData_row0 : LookupTree Int :=
   (.node 1 (.leaf 3600) (.leaf (-4440)))
 
-private def gramData_row1 : LookupTree Int :=
+def gramData_row1 : LookupTree Int :=
   (.node 1 (.leaf (-4440)) (.leaf 5476))
 
 def gramData : LookupTree (LookupTree Int) :=
   (.node 1 (.leaf gramData_row0) (.leaf gramData_row1))
 
-private def actionData_row0 : LookupTree Nat :=
+def actionData_row0 : LookupTree Nat :=
   (.node 1 (.leaf 0) (.leaf 1))
 
 def actionData : LookupTree (LookupTree Nat) :=
   (.leaf actionData_row0)
 
-private def matrixData_row0 : LookupTree Int :=
+def matrixData_row0 : LookupTree Int :=
   (.node 1 (.leaf 86400) (.leaf (-106560)))
 
-private def matrixData_row1 : LookupTree Int :=
+def matrixData_row1 : LookupTree Int :=
   (.node 1 (.leaf (-106560)) (.leaf 131424))
 
 def matrixData : LookupTree (LookupTree Int) :=

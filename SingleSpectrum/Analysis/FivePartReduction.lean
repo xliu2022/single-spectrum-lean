@@ -42,7 +42,7 @@ theorem fivePartObjective_vector (a t p q r s u : ℝ) :
       fivePartScalar a t p q r s u := by
   simpa using fivePartObjective_fourEqual a t ![p,q,r,s,u]
 
-private def tripleVariance (x y z : ℝ) : ℝ :=
+def tripleVariance (x y z : ℝ) : ℝ :=
   (x-y)^2*z + (x-z)^2*y + (y-z)^2*x
 
 private theorem tripleVariance_nonneg {x y z : ℝ}

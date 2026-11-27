@@ -31,7 +31,7 @@ theorem fastKernel0_eq (i j : Fin 2) :
     fastKernel0 i j = Block0.kernel i j := by
   simp only [fastKernel0, Block0.kernel, fastFlagIndex0_correct, fastFlagIndex0]
 
-private def fastFlagIndex1Data : LookupTree (Option (Fin 12)) :=
+def fastFlagIndex1Data : LookupTree (Option (Fin 12)) :=
   (.node 8 (.node 4 (.node 2 (.node 1 (.leaf (some 0)) (.leaf (some 1))) (.node 3 (.leaf (some 1)) (.leaf (some 2)))) (.node 6 (.node 5 (.leaf (some 3)) (.leaf (some 4))) (.node 7 (.leaf (some 4)) (.leaf (some 5))))) (.node 12 (.node 10 (.node 9 (.leaf (some 6)) (.leaf (some 7))) (.node 11 (.leaf (some 7)) (.leaf (some 8)))) (.node 14 (.node 13 (.leaf (some 9)) (.leaf (some 10))) (.node 15 (.leaf (some 10)) (.leaf (some 11))))))
 
 def fastFlagIndex1 (i : Fin 16) : Option (Fin 12) :=
@@ -72,7 +72,7 @@ theorem fastKernel3_eq (i j : Fin 64) :
     fastKernel3 i j = Block3.kernel i j := by
   simp only [fastKernel3, Block3.kernel, fastFlagIndex3_correct, fastFlagIndex3]
 
-private def fastFlagIndex4Data : LookupTree (Option (Fin 50)) :=
+def fastFlagIndex4Data : LookupTree (Option (Fin 50)) :=
   (.node 32 (.node 16 (.node 8 (.node 4 (.node 2 (.node 1 (.leaf (some 0)) (.leaf (some 1))) (.node 3 (.leaf (some 2)) (.leaf (some 3)))) (.node 6 (.node 5 (.leaf (some 4)) (.leaf (some 5))) (.node 7 (.leaf (some 6)) (.leaf (some 7))))) (.node 12 (.node 10 (.node 9 (.leaf (some 8)) (.leaf (some 9))) (.node 11 (.leaf (some 10)) (.leaf (some 11)))) (.node 14 (.node 13 (.leaf (some 12)) (.leaf (some 13))) (.node 15 (.leaf (some 14)) (.leaf (some 15)))))) (.node 24 (.node 20 (.node 18 (.node 17 (.leaf (some 16)) (.leaf (some 17))) (.node 19 (.leaf (some 18)) (.leaf (some 19)))) (.node 22 (.node 21 (.leaf (some 20)) (.leaf (some 21))) (.node 23 (.leaf (some 22)) (.leaf (some 23))))) (.node 28 (.node 26 (.node 25 (.leaf (some 24)) (.leaf (some 25))) (.node 27 (.leaf (some 26)) (.leaf (some 27)))) (.node 30 (.node 29 (.leaf (some 28)) (.leaf (some 29))) (.node 31 (.leaf (some 30)) (.leaf (some 31))))))) (.node 48 (.node 40 (.node 36 (.node 34 (.node 33 (.leaf (some 32)) (.leaf (some 33))) (.node 35 (.leaf (some 34)) (.leaf (some 35)))) (.node 38 (.node 37 (.leaf (some 36)) (.leaf (some 37))) (.node 39 (.leaf (some 38)) (.leaf (some 39))))) (.node 44 (.node 42 (.node 41 (.leaf (some 40)) (.leaf (some 41))) (.node 43 (.leaf (some 42)) (.leaf (some 43)))) (.node 46 (.node 45 (.leaf none) (.leaf none)) (.node 47 (.leaf none) (.leaf none))))) (.node 56 (.node 52 (.node 50 (.node 49 (.leaf (some 44)) (.leaf (some 45))) (.node 51 (.leaf none) (.leaf none))) (.node 54 (.node 53 (.leaf (some 46)) (.leaf (some 47))) (.node 55 (.leaf none) (.leaf none)))) (.node 60 (.node 58 (.node 57 (.leaf (some 48)) (.leaf (some 49))) (.node 59 (.leaf none) (.leaf none))) (.node 62 (.node 61 (.leaf none) (.leaf none)) (.node 63 (.leaf none) (.leaf none)))))))
 
 def fastFlagIndex4 (i : Fin 64) : Option (Fin 50) :=
@@ -91,7 +91,7 @@ theorem fastKernel4_eq (i j : Fin 64) :
   simp only [fastKernel4, Block4.kernel, fastFlagIndex4_correct]
   rfl
 
-private def fastFlagIndex5Data : LookupTree (Option (Fin 39)) :=
+def fastFlagIndex5Data : LookupTree (Option (Fin 39)) :=
   (.node 32 (.node 16 (.node 8 (.node 4 (.node 2 (.node 1 (.leaf (some 0)) (.leaf (some 1))) (.node 3 (.leaf (some 2)) (.leaf (some 3)))) (.node 6 (.node 5 (.leaf (some 4)) (.leaf (some 5))) (.node 7 (.leaf (some 6)) (.leaf (some 7))))) (.node 12 (.node 10 (.node 9 (.leaf (some 8)) (.leaf (some 9))) (.node 11 (.leaf (some 10)) (.leaf (some 11)))) (.node 14 (.node 13 (.leaf (some 12)) (.leaf (some 13))) (.node 15 (.leaf (some 14)) (.leaf (some 15)))))) (.node 24 (.node 20 (.node 18 (.node 17 (.leaf (some 16)) (.leaf (some 17))) (.node 19 (.leaf (some 18)) (.leaf (some 19)))) (.node 22 (.node 21 (.leaf (some 20)) (.leaf (some 21))) (.node 23 (.leaf (some 22)) (.leaf (some 23))))) (.node 28 (.node 26 (.node 25 (.leaf (some 24)) (.leaf (some 25))) (.node 27 (.leaf none) (.leaf none))) (.node 30 (.node 29 (.leaf none) (.leaf none)) (.node 31 (.leaf none) (.leaf none)))))) (.node 48 (.node 40 (.node 36 (.node 34 (.node 33 (.leaf (some 26)) (.leaf (some 27))) (.node 35 (.leaf (some 28)) (.leaf (some 29)))) (.node 38 (.node 37 (.leaf (some 30)) (.leaf (some 31))) (.node 39 (.leaf (some 32)) (.leaf (some 33))))) (.node 44 (.node 42 (.node 41 (.leaf (some 34)) (.leaf none)) (.node 43 (.leaf (some 35)) (.leaf none))) (.node 46 (.node 45 (.leaf none) (.leaf none)) (.node 47 (.leaf none) (.leaf none))))) (.node 56 (.node 52 (.node 50 (.node 49 (.leaf (some 36)) (.leaf none)) (.node 51 (.leaf none) (.leaf none))) (.node 54 (.node 53 (.leaf (some 37)) (.leaf none)) (.node 55 (.leaf none) (.leaf none)))) (.node 60 (.node 58 (.node 57 (.leaf (some 38)) (.leaf none)) (.node 59 (.leaf none) (.leaf none))) (.node 62 (.node 61 (.leaf none) (.leaf none)) (.node 63 (.leaf none) (.leaf none)))))))
 
 def fastFlagIndex5 (i : Fin 64) : Option (Fin 39) :=
@@ -110,7 +110,7 @@ theorem fastKernel5_eq (i j : Fin 64) :
   simp only [fastKernel5, Block5.kernel, fastFlagIndex5_correct]
   rfl
 
-private def fastFlagIndex6Data : LookupTree (Option (Fin 30)) :=
+def fastFlagIndex6Data : LookupTree (Option (Fin 30)) :=
   (.node 32 (.node 16 (.node 8 (.node 4 (.node 2 (.node 1 (.leaf (some 0)) (.leaf (some 1))) (.node 3 (.leaf (some 2)) (.leaf (some 3)))) (.node 6 (.node 5 (.leaf (some 4)) (.leaf (some 5))) (.node 7 (.leaf (some 6)) (.leaf (some 7))))) (.node 12 (.node 10 (.node 9 (.leaf (some 8)) (.leaf (some 9))) (.node 11 (.leaf (some 10)) (.leaf (some 11)))) (.node 14 (.node 13 (.leaf (some 12)) (.leaf none)) (.node 15 (.leaf none) (.leaf none))))) (.node 24 (.node 20 (.node 18 (.node 17 (.leaf (some 13)) (.leaf (some 14))) (.node 19 (.leaf (some 15)) (.leaf none))) (.node 22 (.node 21 (.leaf (some 16)) (.leaf (some 17))) (.node 23 (.leaf none) (.leaf none)))) (.node 28 (.node 26 (.node 25 (.leaf (some 18)) (.leaf (some 19))) (.node 27 (.leaf none) (.leaf none))) (.node 30 (.node 29 (.leaf none) (.leaf none)) (.node 31 (.leaf none) (.leaf none)))))) (.node 48 (.node 40 (.node 36 (.node 34 (.node 33 (.leaf (some 20)) (.leaf (some 21))) (.node 35 (.leaf (some 22)) (.leaf none))) (.node 38 (.node 37 (.leaf (some 23)) (.leaf none)) (.node 39 (.leaf (some 24)) (.leaf none)))) (.node 44 (.node 42 (.node 41 (.leaf (some 25)) (.leaf none)) (.node 43 (.leaf (some 26)) (.leaf none))) (.node 46 (.node 45 (.leaf none) (.leaf none)) (.node 47 (.leaf none) (.leaf none))))) (.node 56 (.node 52 (.node 50 (.node 49 (.leaf (some 27)) (.leaf none)) (.node 51 (.leaf none) (.leaf none))) (.node 54 (.node 53 (.leaf (some 28)) (.leaf none)) (.node 55 (.leaf none) (.leaf none)))) (.node 60 (.node 58 (.node 57 (.leaf (some 29)) (.leaf none)) (.node 59 (.leaf none) (.leaf none))) (.node 62 (.node 61 (.leaf none) (.leaf none)) (.node 63 (.leaf none) (.leaf none)))))))
 
 def fastFlagIndex6 (i : Fin 64) : Option (Fin 30) :=
