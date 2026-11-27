@@ -20,6 +20,15 @@ The workflow builds the independent modules, audits the proof declarations,
 and runs Comparator with Lean and NanoDa. The run for a given commit supplies
 that revision's verification results.
 
+The [module-system verification report](verification/runs/20261127T145415.431697Z-24344/report.json)
+records all 319 commands succeeding against proof source
+[`868ea45`](https://github.com/xliu2022/single-spectrum-lean/commit/868ea45fb5906315a676530189003d37927e21fb).
+The [axiom audit](verification/runs/20261127T145415.431697Z-24344/0318-all-axioms.log)
+covers 11,338 declarations in 313 proof modules, including 7,342 private
+declarations. The [main-theorem check](verification/runs/20261127T145415.431697Z-24344/0319-main-theorem.log)
+records the three permitted axioms for both the library theorem and the
+Solution theorem.
+
 ## Verified main theorem
 
 The development proves the paper's main theorem as

@@ -1,0 +1,4 @@
+'SingleSpectrum.paper_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.interval_in_closure_of_single_turan_densities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

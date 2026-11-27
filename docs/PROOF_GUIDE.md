@@ -608,6 +608,8 @@ Quot.sound
 
 ### 13.3 最终验收记录与复现
 
+迁移到 Lean 模块系统后，验收同时检查原主定理 `SingleSpectrum.paper_main` 和 Palomar 入口 `SingleSpectrum.interval_in_closure_of_single_turan_densities`。313 个证明模块中的 11,338 个声明均通过公理审计，319 条验收命令全部成功。可查阅[迁移后的验收报告](../verification/runs/20261127T145415.431697Z-24344/report.json)和[两个主定理的公理输出](../verification/runs/20261127T145415.431697Z-24344/0319-main-theorem.log)。下表保留迁移前 312 个模块的验收记录，供核对原始证明。
+
 [VERIFICATION.md](VERIFICATION.md) 规定的流程检查固定的 Lean/Mathlib 版本、全部项目模块的聚合覆盖、真实全模块与默认 Lake 目标构建、全部项目声明的传递公理依赖，以及源文件集合和哈希在验证期间保持不变。
 
 逐模块实际运行 `lake --fail-fast build +Module:olean`，最后执行一次 `lake --rehash --fail-fast build`，对全聚合依赖重新计算哈希，再运行总公理审计和精确主定理检查。省去每个模块重复的 `--rehash` 只改变重复读取的开销，不省略最后的聚合重算或源码 SHA-256 一致性检查。

@@ -5,6 +5,19 @@ snapshot through a real Lake build, a complete declaration axiom audit and
 an exact main-theorem typecheck. Preparing the driver, generating an
 aggregate import or passing a preflight is not a proof of the main theorem.
 
+## Module-system verification
+
+The [verification report](../verification/runs/20261127T145415.431697Z-24344/report.json)
+at proof source commit `868ea45fb5906315a676530189003d37927e21fb` records a
+successful default build, 313 individually built proof modules and 340 input
+files with matching SHA-256 hashes before and after verification. The full
+[declaration audit](../verification/runs/20261127T145415.431697Z-24344/0318-all-axioms.log)
+covers 11,338 declarations, including 9,395 theorems and 7,342 private
+declarations. The categories overlap. The [last check](../verification/runs/20261127T145415.431697Z-24344/0319-main-theorem.log)
+reports the permitted axioms for the library theorem and its ordinary-limit
+form in Solution. Comparator's independent kernel replay is a separate
+step in the Linux workflow.
+
 ## Recorded run of the original source snapshot
 
 The following counts refer to source commit `a05bcf61c18bad22a9ee400edd223997929c64a9`.

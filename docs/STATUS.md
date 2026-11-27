@@ -2,11 +2,11 @@
 
 The unconditional endpoint is
 `SingleSpectrum.paper_main : SingleSpectrum.PaperMainStatement`.
-The real Lake build, complete declaration axiom audit and exact main-type
-check passed in run `20261127T101746.308082Z-5`, completed at
-`2026-11-27T10:24:00.139055+00:00`.
-The [archived report](../verification/runs/20261127T101746.308082Z-5/report.json)
-records both completion flags as `true` and the source snapshot as unchanged.
+The [module-system verification](../verification/runs/20261127T145415.431697Z-24344/report.json)
+completed at `2026-11-27T14:59:25.192696+00:00`. It covers the library
+endpoint and the independent Challenge's ordinary-limit formulation in
+Solution. The [original acceptance report](../verification/runs/20261127T101746.308082Z-5/report.json)
+preserves the earlier run before the port.
 
 ## The target and its meaning
 
