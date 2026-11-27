@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.UniformShadow
-import SingleSpectrum.Lagrangian.Basic
+module
+
+public import SingleSpectrum.Hypergraph.UniformShadow
+public import SingleSpectrum.Lagrangian.Basic
 
 /-! # Lagrangians do not decrease under uniform shadows
 
@@ -12,6 +14,8 @@ The proof uses the exact sum-of-links polynomial identity and induction on
 the change in uniformity. It establishes the shadow comparison used in
 Section 7.1 without a separate counting or sampling hypothesis.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

@@ -3,11 +3,13 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import Mathlib.Basic.Real.Basic
-import SingleSpectrum.CommonTactics
-import Mathlib.Analysis.Complex.Exponential
-import Mathlib.Data.Finset.Lattice.Fold
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import Mathlib.Basic.Real.Basic
+public import SingleSpectrum.CommonTactics
+public import Mathlib.Analysis.Complex.Exponential
+public import Mathlib.Data.Finset.Lattice.Fold
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 /-!
 # Discrete error tracking
@@ -17,6 +19,8 @@ noise and a Lipschitz drift-error bound into a uniform tracking estimate.
 They do not assert that a random graph has the required drift or that a
 quasirandom stopping condition is preserved; those are separate obligations.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

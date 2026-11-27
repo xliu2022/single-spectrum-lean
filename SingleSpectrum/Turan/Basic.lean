@@ -3,12 +3,14 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Basic
-import Mathlib.Combinatorics.Enumerative.DoubleCounting
-import Mathlib.Data.Nat.Choose.Cast
-import Mathlib.Topology.Instances.Real.Lemmas
-import Mathlib.Topology.Order.MonotoneConvergence
-import Mathlib.Order.Lattice.Nat
+module
+
+public import SingleSpectrum.Hypergraph.Basic
+public import Mathlib.Combinatorics.Enumerative.DoubleCounting
+public import Mathlib.Data.Nat.Choose.Cast
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import Mathlib.Topology.Order.MonotoneConvergence
+public import Mathlib.Order.Lattice.Nat
 
 /-!
 # Ordinary Turán numbers and densities for finite uniform hypergraphs
@@ -19,6 +21,8 @@ on `Fin n`.  The density is the infimum of these actual normalized extremal
 numbers, and the averaging argument below proves that it is their limit.
 It is not defined using Lagrangians or homomorphism avoidance.
 -/
+
+@[expose] public section
 
 open Finset Filter Set
 open scoped Topology BigOperators

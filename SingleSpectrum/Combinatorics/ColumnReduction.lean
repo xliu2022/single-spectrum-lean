@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.GeneralColoringExtension
+module
+
+public import SingleSpectrum.Combinatorics.GeneralColoringExtension
 
 /-!
 # Recoloring a product whose columns miss a color
@@ -13,6 +15,8 @@ that a nonconstant column is not legal on the first factor; Lemma 7.3 supplies
 that fact when every column misses a color.  Every monochromatic edge of the
 new coloring consists entirely of columns which were already constant.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

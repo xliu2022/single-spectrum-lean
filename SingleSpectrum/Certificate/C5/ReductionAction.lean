@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.Permutations
-import SingleSpectrum.Certificate.C5.ReductionActionData
-import SingleSpectrum.Certificate.C5.FiniteChunking
+module
+
+public import SingleSpectrum.Certificate.C5.Permutations
+public import SingleSpectrum.Certificate.C5.ReductionActionData
+public import SingleSpectrum.Certificate.C5.FiniteChunking
 
 /-! # Exact action specialization for the stored reduction witnesses
 
@@ -13,6 +15,9 @@ These are the lexicographic witness permutations, independently of the
 Mathlib permutation enumeration used by the score.  The original semantic
 reduction predicate is preserved; only this proved equality may rewrite it.
 -/
+
+@[expose] public section
+
 set_option maxRecDepth 16384
 set_option maxHeartbeats 0
 

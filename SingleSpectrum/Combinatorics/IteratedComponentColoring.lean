@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.ComponentColoring
+module
+
+public import SingleSpectrum.Combinatorics.ComponentColoring
 
 /-!
 # Enlarging all cycle factors
@@ -12,6 +14,8 @@ An auxiliary ternary relation keeps track of already enlarged factors.  This
 also handles the zero-coordinate induction base without incorrectly treating
 the empty categorical product as a three-uniform hypergraph with edges.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

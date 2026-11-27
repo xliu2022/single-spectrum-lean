@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.SpreadSTS
-import Mathlib.Data.Nat.Choose.Bounds
+module
+
+public import SingleSpectrum.Construction.SpreadSTS
+public import Mathlib.Data.Nat.Choose.Bounds
 
 /-! # Two independent spread Steiner systems
 
@@ -13,6 +15,8 @@ each prescribed triple to one of the two samples and summing over the
 assignments. Independence is the exact product-law identity. The expected
 overlap is bounded by the singleton spread probabilities.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

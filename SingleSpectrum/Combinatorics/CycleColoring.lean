@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.CliqueProduct
-import SingleSpectrum.Hypergraph.SmallConfigurations
-import SingleSpectrum.Hypergraph.LegalColoring
+module
+
+public import SingleSpectrum.Combinatorics.CliqueProduct
+public import SingleSpectrum.Hypergraph.SmallConfigurations
+public import SingleSpectrum.Hypergraph.LegalColoring
 
 /-!
 # Legal colorings of powers of the tight five-cycle
@@ -14,6 +16,8 @@ This file proves Lemma 5.1 of Chen--Liu.  A monochromatic edge of the complete
 graph product forces every tuple to have that color.  The already proved
 Greenwell--Lovász theorem then gives the coordinate-permutation classification.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Steiner
-import SingleSpectrum.Probability.FiniteLaw
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
-import Mathlib.Data.Nat.Choose.Bounds
+module
+
+public import SingleSpectrum.Hypergraph.Steiner
+public import SingleSpectrum.Probability.FiniteLaw
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+public import Mathlib.Data.Nat.Choose.Bounds
 
 /-!
 # Repairing every small forbidden dense configuration
@@ -16,6 +18,8 @@ A record consists of a vertex set of size `v+2`, for `v : Fin 95`, and
 record gives 96-local admissibility, and costs at most the number of
 records. The probability estimate counts the fixed records before sampling.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

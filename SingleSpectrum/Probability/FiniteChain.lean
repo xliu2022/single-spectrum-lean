@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Probability.RareIncrement
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+
+public import SingleSpectrum.Probability.RareIncrement
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-!
 # Adaptive finite chains and exponential moments
@@ -16,6 +18,8 @@ Fubini; neither independence nor a measure-theoretic martingale theorem is
 assumed. The last theorem retains the `O(1/N)` probability of a nonzero
 increment needed for a triangle-removal process.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

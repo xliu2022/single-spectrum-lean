@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import Mathlib.Analysis.SpecialFunctions.Sqrt
-import SingleSpectrum.CommonTactics
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import SingleSpectrum.CommonTactics
 
 /-!
 # The first fixed point of the five-part construction
@@ -13,6 +15,8 @@ This file proves the algebraic and order properties of the function `R` in
 Lemma 6.2 of Chen--Liu, *Intervals in the closure of the single-hypergraph
 Turán spectrum*.  These are unconditional real-analysis statements.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

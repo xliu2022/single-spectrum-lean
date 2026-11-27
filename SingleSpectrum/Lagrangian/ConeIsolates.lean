@@ -3,16 +3,20 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Isolates
-import SingleSpectrum.Lagrangian.Cone
-import SingleSpectrum.Analysis.SparseConeBounds
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import SingleSpectrum.Hypergraph.Isolates
+public import SingleSpectrum.Lagrangian.Cone
+public import SingleSpectrum.Analysis.SparseConeBounds
+public import Mathlib.Analysis.SpecificLimits.Basic
 
 /-! # Cone Lagrangians after adding isolated base vertices
 
 This proves Lemma 3.5 using a convex combination of an old cone weighting
 and the scalar star bound. The old base may be empty or carry zero weight.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 open Finset Set Filter

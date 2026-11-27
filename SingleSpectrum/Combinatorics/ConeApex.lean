@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.TwoRoots
-import SingleSpectrum.Combinatorics.CliqueProduct
-import SingleSpectrum.Hypergraph.Product
-import SingleSpectrum.Hypergraph.Cone
+module
+
+public import SingleSpectrum.Combinatorics.TwoRoots
+public import SingleSpectrum.Combinatorics.CliqueProduct
+public import SingleSpectrum.Hypergraph.Product
+public import SingleSpectrum.Hypergraph.Cone
 
 /-!
 # The apex fiber of a homomorphism from a categorical product
@@ -15,6 +17,8 @@ This module proves Lemma 3.3 for the actual categorical product and cone.
 The three-leaf product is handled by the already proved permutation-clique
 form of the Greenwell--Lovász rigidity theorem.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

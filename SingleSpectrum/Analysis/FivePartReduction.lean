@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.FivePart
-import SingleSpectrum.Analysis.PolynomialBounds
+module
+
+public import SingleSpectrum.Analysis.FivePart
+public import SingleSpectrum.Analysis.PolynomialBounds
 
 /-!
 # Reduction of the actual five-part maximum to one variable
@@ -13,6 +15,8 @@ This file proves Lemma 6.1.  A four-variable sum-of-squares certificate bounds
 the boundary.  Merging and then equalizing two coordinates shows that an
 optimizer above the boundary value has its first four coordinates equal.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

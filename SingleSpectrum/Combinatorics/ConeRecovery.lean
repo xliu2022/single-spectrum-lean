@@ -3,15 +3,19 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.RecoveryLocal
-import SingleSpectrum.Hypergraph.Shadow
-import SingleSpectrum.Hypergraph.SmallConfigurations
-import Mathlib.Data.Fin.VecNotation
+module
+
+public import SingleSpectrum.Combinatorics.RecoveryLocal
+public import SingleSpectrum.Hypergraph.Shadow
+public import SingleSpectrum.Hypergraph.SmallConfigurations
+public import Mathlib.Data.Fin.VecNotation
 
 /-! # Majority recovery from a product with `B`
 
 This is Lemma 3.4, using the actual four-edge hypergraph `fourEdgeB`.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

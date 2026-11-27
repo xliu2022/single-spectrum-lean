@@ -3,13 +3,15 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import Mathlib.Basic.Real.Basic
-import Mathlib.Algebra.Order.Field.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Algebra.Order.Field.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
 
 /-! # Scalar drift estimates for triangle removal
 
@@ -17,6 +19,8 @@ The variables are real-valued counts. The hypotheses isolate the elementary
 edge, triangle and neighborhood-count estimates from the finite stochastic
 process. The correction `36 / n^3` in the target increment is retained.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

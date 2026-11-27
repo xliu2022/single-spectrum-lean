@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.RawTables
+module
+
+public import SingleSpectrum.Certificate.C5.RawTables
 
 /-! # Pure tables for the 45 two-root orbits
 
@@ -11,6 +13,9 @@ The original row order is the existing `permutationPackedRows` order.  A code
 is `16 * orbit + symmetry`.  All uses of these tables are certified separately
 by inverse, role-index and Boolean-kernel equalities.
 -/
+
+@[expose] public section
+
 set_option maxRecDepth 32768
 
 namespace SingleSpectrum.C5Certificate

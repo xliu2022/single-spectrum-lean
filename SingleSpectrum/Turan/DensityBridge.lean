@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Turan.HomSampling
-import SingleSpectrum.Turan.Classes
+module
+
+public import SingleSpectrum.Turan.HomSampling
+public import SingleSpectrum.Turan.Classes
 
 /-! # The ordinary Turán-density / homomorphism-free Lagrangian identity
 
@@ -14,6 +16,8 @@ bound: fixed-size samples of increasingly large ordinary forbidden-free
 hosts are asymptotically homomorphism-free. A second limit in the sample
 size removes its falling-factorial normalization.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 open Filter

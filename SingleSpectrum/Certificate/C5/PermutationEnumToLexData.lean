@@ -3,13 +3,18 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.RawTables
+module
+
+public import SingleSpectrum.Certificate.C5.RawTables
 
 /-! # Positions of the Mathlib permutations in the stored witness table
 
 This data table carries no correspondence assumption. The proof module checks
 the six vertex images for every one of its 720 entries before using it.
 -/
+
+@[expose] public section
+
 set_option maxRecDepth 32768
 
 namespace SingleSpectrum.C5Certificate

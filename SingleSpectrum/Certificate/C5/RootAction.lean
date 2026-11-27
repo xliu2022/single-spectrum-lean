@@ -3,9 +3,14 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.Permutations
+module
+
+public import SingleSpectrum.Certificate.C5.Permutations
 
 /-! # Exact ten-bit specialization of the root normalization action -/
+
+@[expose] public section
+
 namespace SingleSpectrum.C5Certificate
 
 def rootPullFive (a : BitVec 10) (p : Fin 120) : BitVec 10 :=

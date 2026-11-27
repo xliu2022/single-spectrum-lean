@@ -3,11 +3,13 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.ReductionAction
-import SingleSpectrum.Certificate.C5.PermutationEdgeMapData
-import SingleSpectrum.Certificate.C5.PermutationEnumToLexData
-import SingleSpectrum.Certificate.C5.FiniteChunking
-import Mathlib.Data.Fintype.Perm
+module
+
+public import SingleSpectrum.Certificate.C5.ReductionAction
+public import SingleSpectrum.Certificate.C5.PermutationEdgeMapData
+public import SingleSpectrum.Certificate.C5.PermutationEnumToLexData
+public import SingleSpectrum.Certificate.C5.FiniteChunking
+public import Mathlib.Data.Fintype.Perm
 
 /-! # The score's permutation table via the proved witness action
 
@@ -16,6 +18,9 @@ number rows. The existing `reduction_edge_index` supplies the action on triples;
 no new finite check computes a `Finset.image`. The public list identity has
 the same statement as the direct action-check implementation.
 -/
+
+@[expose] public section
+
 set_option maxRecDepth 32768
 set_option maxHeartbeats 0
 

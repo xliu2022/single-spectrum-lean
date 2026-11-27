@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Suspension
-import SingleSpectrum.Lagrangian.Basic
-import Mathlib.Analysis.MeanInequalities
+module
+
+public import SingleSpectrum.Hypergraph.Suspension
+public import SingleSpectrum.Lagrangian.Basic
+public import Mathlib.Analysis.MeanInequalities
 
 /-! # Exact Lagrangian scaling under suspension
 
@@ -13,6 +15,8 @@ The finite AM--GM bound is converted from real powers to natural powers.
 The sharp lower bound uses an actual optimal base vector, gives the base
 total mass `3 / (k + 3)`, and gives each anchor mass `1 / (k + 3)`.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

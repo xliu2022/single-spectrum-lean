@@ -3,15 +3,19 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.SparseCone
-import SingleSpectrum.Lagrangian.JFree
-import SingleSpectrum.Lagrangian.Restriction
+module
+
+public import SingleSpectrum.Lagrangian.SparseCone
+public import SingleSpectrum.Lagrangian.JFree
+public import SingleSpectrum.Lagrangian.Restriction
 
 /-! # Optimal base weights in locally sparse cones
 
 The support and weighted-link estimates in Lemma 4.2 are proved for the
 actual cone construction, retaining all original isolated vertices.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

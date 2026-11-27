@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Sparsity
-import SingleSpectrum.Lagrangian.Support
-import Mathlib.Data.Fintype.EquivFin
+module
+
+public import SingleSpectrum.Hypergraph.Sparsity
+public import SingleSpectrum.Lagrangian.Support
+public import Mathlib.Data.Fintype.EquivFin
 
 /-! # The universal Lagrangian bound for sparse triple systems
 
@@ -14,6 +16,8 @@ In the normalization used here the Lagrangian is at most `2 / 9`.
 Minimal optimal supports are two-covered; sparsity then forces exactly three
 vertices whenever the Lagrangian is positive.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

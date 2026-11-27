@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Probability.FiniteHistorySupport
+module
+
+public import SingleSpectrum.Probability.FiniteHistorySupport
 
 /-!
 # Concentration of centered noise in an actual finite history
@@ -12,6 +14,8 @@ Bounds on the conditional kernels are required only for positive-weight
 transitions. The history construction then supplies the centered recursion
 and preservation of every past noise value automatically.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.FiniteHistory
 

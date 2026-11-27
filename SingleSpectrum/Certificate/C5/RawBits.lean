@@ -3,11 +3,15 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import Mathlib.Data.List.GetD
-import Mathlib.Data.Fin.VecNotation
-import Init.Data.BitVec.Lemmas
+module
+
+public import Mathlib.Data.List.GetD
+public import Mathlib.Data.Fin.VecNotation
+public import Init.Data.BitVec.Lemmas
 
 /-! # Small computational bit-vector layer for kernel certificate checking -/
+
+@[expose] public section
 
 namespace SingleSpectrum.C5Certificate
 

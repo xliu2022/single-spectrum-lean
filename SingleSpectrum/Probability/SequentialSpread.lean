@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Probability.FiniteSampling
-import Mathlib.Algebra.Order.Ring.Pow
+module
+
+public import SingleSpectrum.Probability.FiniteSampling
+public import Mathlib.Algebra.Order.Ring.Pow
 
 /-!
 # Spread bounds for an adaptive one-element-at-a-time selection
@@ -15,6 +17,8 @@ selected set is `(n*q)`-spread. The proof uses a recurrence for the event
 that a prescribed set has been selected, rather than enumerating possible
 selection times. It allows stopping and freezing the process.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

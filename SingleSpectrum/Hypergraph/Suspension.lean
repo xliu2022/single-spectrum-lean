@@ -3,14 +3,18 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Basic
-import Mathlib.Data.Fintype.Sum
+module
+
+public import SingleSpectrum.Hypergraph.Basic
+public import Mathlib.Data.Fintype.Sum
 
 /-! # Suspensions of triple systems
 
 The same `k` new anchor vertices are added to every base edge. The construction
 uses a disjoint sum, so it also covers an empty base type and zero anchors.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

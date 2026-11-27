@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.RawTables
+module
+
+public import SingleSpectrum.Certificate.C5.RawTables
 
 /-! # Concrete integer tables for C5 certificate block 5
 
@@ -11,6 +13,9 @@ This data module uses only the elementary lookup layer. Rows are separate
 constants so no large table expression is elaborated together with Mathlib.
 The exact identities involving these tables are checked in `Block5`.
 -/
+
+@[expose] public section
+
 set_option maxRecDepth 16384
 set_option maxHeartbeats 0
 

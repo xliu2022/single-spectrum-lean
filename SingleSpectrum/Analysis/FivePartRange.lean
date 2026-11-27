@@ -3,9 +3,13 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.FivePart
+module
+
+public import SingleSpectrum.Analysis.FivePart
 
 /-! # The range of the five-part variational value -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

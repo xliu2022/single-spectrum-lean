@@ -3,12 +3,14 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Cone
-import SingleSpectrum.Lagrangian.Basic
-import SingleSpectrum.Lagrangian.Stationarity
-import SingleSpectrum.Analysis.SymmetricSums
-import SingleSpectrum.Combinatorics.Deletion
-import Mathlib.Data.Nat.Choose.Cast
+module
+
+public import SingleSpectrum.Hypergraph.Cone
+public import SingleSpectrum.Lagrangian.Basic
+public import SingleSpectrum.Lagrangian.Stationarity
+public import SingleSpectrum.Analysis.SymmetricSums
+public import SingleSpectrum.Combinatorics.Deletion
+public import Mathlib.Data.Nat.Choose.Cast
 
 /-! # Cone polynomials and the dense-base lower bound
 
@@ -16,6 +18,8 @@ The witness weighting gives the apex mass `1/3` and divides mass `2/3`
 uniformly among the base vertices. This proves equation (4.5) from the paper
 for the actual finite hypergraph construction.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 open Finset

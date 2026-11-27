@@ -3,10 +3,14 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.Encoding
-import SingleSpectrum.Certificate.C5.RawScore
+module
+
+public import SingleSpectrum.Certificate.C5.Encoding
+public import SingleSpectrum.Certificate.C5.RawScore
 
 /-! # Relating the integer score to actual hypergraphs -/
+
+@[expose] public section
 
 namespace SingleSpectrum.C5Certificate
 open RGraph

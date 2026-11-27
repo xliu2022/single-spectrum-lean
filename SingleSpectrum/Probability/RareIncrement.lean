@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Probability.FiniteLaw
-import Mathlib.Analysis.Complex.Exponential
+module
+
+public import SingleSpectrum.Probability.FiniteLaw
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Exponential moments of rare bounded increments
@@ -14,6 +16,8 @@ Bernstein/Freedman argument. They retain the small probability of a change,
 rather than discarding it in a bound based only on the absolute jump size.
 The adaptive composition theorem is an exact finite-kernel calculation.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.FiniteLaw
 

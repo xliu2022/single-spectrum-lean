@@ -3,9 +3,13 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.FiniteChecks
-import SingleSpectrum.Certificate.C5.RootAction
-import SingleSpectrum.Certificate.C5.FiniteChunking
+module
+
+public import SingleSpectrum.Certificate.C5.FiniteChecks
+public import SingleSpectrum.Certificate.C5.RootAction
+public import SingleSpectrum.Certificate.C5.FiniteChunking
+
+@[expose] public section
 
 set_option maxRecDepth 16384
 set_option maxHeartbeats 0

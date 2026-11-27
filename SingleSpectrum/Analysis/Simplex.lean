@@ -3,15 +3,19 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import Mathlib.Analysis.Convex.StdSimplex
-import Mathlib.Topology.Order.Compact
-import SingleSpectrum.CommonTactics
+module
+
+public import Mathlib.Analysis.Convex.StdSimplex
+public import Mathlib.Topology.Order.Compact
+public import SingleSpectrum.CommonTactics
 
 /-! # Finite probability vectors and compact maximization
 
 This module uses ordinary real-valued functions, so the combinatorial modules
 can take finite sums without repeatedly converting between weight types.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

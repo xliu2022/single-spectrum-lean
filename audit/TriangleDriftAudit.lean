@@ -1,3 +1,5 @@
+module
+
 import SingleSpectrum.Analysis.TriangleDriftBounds
 
 #check SingleSpectrum.triangle_count_lower_bound

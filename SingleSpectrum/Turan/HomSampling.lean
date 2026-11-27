@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Turan.HomDensity
-import SingleSpectrum.Turan.LagrangianLowerBound
+module
+
+public import SingleSpectrum.Turan.HomDensity
+public import SingleSpectrum.Turan.LagrangianLowerBound
 
 /-! # Homomorphism-free finite samples of large forbidden-free hosts
 
@@ -13,6 +15,8 @@ The finite supersaturation estimate makes every possible forbidden homomorphic
 image rare, uniformly in the large host. Averaging the sample edge polynomial
 then bounds the host density by the homomorphism-avoiding Lagrangian supremum.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 open Filter

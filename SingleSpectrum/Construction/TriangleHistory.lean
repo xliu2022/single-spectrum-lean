@@ -3,10 +3,14 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.TriangleKernelBounds
-import SingleSpectrum.Probability.FiniteHistoryTracking
+module
+
+public import SingleSpectrum.Construction.TriangleKernelBounds
+public import SingleSpectrum.Probability.FiniteHistoryTracking
 
 /-! # The finite history law of the stopped triangle-removal process -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

@@ -156,6 +156,11 @@ been separately formalized merely because the main theorem is proved.
 
 ## Acceptance evidence
 
+The figures below describe source commit
+`a05bcf61c18bad22a9ee400edd223997929c64a9`. Verification of the migrated
+modules and the independent Challenge is recorded by the
+[commit-specific workflow](https://github.com/xliu2022/single-spectrum-lean/actions/workflows/verify.yml).
+
 | Recorded quantity | Value |
 | --- | --- |
 | Project modules built | 312 |

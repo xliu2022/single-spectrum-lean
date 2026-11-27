@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.SpreadTriple
+module
+
+public import SingleSpectrum.Construction.SpreadTriple
 
 /-!
 # The precise external spread-distribution input
@@ -14,6 +16,8 @@ assertion that this deep external theorem has been formally proved. The
 definition contains only actual Steiner systems and the spread bound;
 none of the sparse-base conclusions of Lemma 4.1 are built into it.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

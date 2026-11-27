@@ -3,16 +3,21 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.TwoRootGroupingData
-import SingleSpectrum.Certificate.C5.FastKernels
-import SingleSpectrum.Certificate.C5.FastSelectBits
-import Mathlib.Tactic.FinCases
+module
+
+public import SingleSpectrum.Certificate.C5.TwoRootGroupingData
+public import SingleSpectrum.Certificate.C5.FastKernels
+public import SingleSpectrum.Certificate.C5.FastSelectBits
+public import Mathlib.Tactic.FinCases
 
 /-! # Exact invariance of the two-root kernel
 
 There are 16 symmetries and 256 Boolean functions on the eight edge roles.
 Each symmetry is checked in a separate kernel reduction.
 -/
+
+@[expose] public section
+
 set_option maxRecDepth 32768
 set_option maxHeartbeats 0
 

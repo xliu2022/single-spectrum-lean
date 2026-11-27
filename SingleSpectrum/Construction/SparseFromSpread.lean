@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.SpreadRepair
-import SingleSpectrum.Construction.SparsePadding
+module
+
+public import SingleSpectrum.Construction.SpreadRepair
+public import SingleSpectrum.Construction.SparsePadding
 
 /-!
 # The full Steiner-distribution route to Lemma 4.1
@@ -14,6 +16,8 @@ as an explicit input. All sampling, repair, order adjustment, and eventual
 quantifiers between that input and `SparseBaseExistence` are proved here.
 The separate partial-system route does not need this congruence adjustment.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

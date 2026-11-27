@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Product
-import SingleSpectrum.Turan.LagrangianLowerBound
+module
+
+public import SingleSpectrum.Hypergraph.Product
+public import SingleSpectrum.Turan.LagrangianLowerBound
 
 /-! # Finite hypergraph classes and the density identity
 
@@ -12,6 +14,8 @@ import SingleSpectrum.Turan.LagrangianLowerBound
 is proved for every uniformity in `Turan.DensityBridge`. Stating the
 interface here keeps the class arguments independent of that proof.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

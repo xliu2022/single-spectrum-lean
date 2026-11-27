@@ -3,10 +3,14 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Turan.Basic
-import Mathlib.Analysis.SpecialFunctions.Choose
+module
+
+public import SingleSpectrum.Turan.Basic
+public import Mathlib.Analysis.SpecialFunctions.Choose
 
 /-! # Equivalence of the binomial and homogeneous density normalizations -/
+
+@[expose] public section
 
 open Filter Asymptotics
 open scoped Topology

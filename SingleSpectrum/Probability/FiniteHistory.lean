@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Probability.FiniteSampling
-import SingleSpectrum.Probability.RareIncrementSupport
+module
+
+public import SingleSpectrum.Probability.FiniteSampling
+public import SingleSpectrum.Probability.RareIncrementSupport
 
 /-!
 # A finite history model for adaptive sampling
@@ -15,6 +17,8 @@ later coordinates have no influence on that choice. After `T` the chain
 is frozen. This makes past observables actual functions on one finite
 sample type, while retaining exact conditional finite laws.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

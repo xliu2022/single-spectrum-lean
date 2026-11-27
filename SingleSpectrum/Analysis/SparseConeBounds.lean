@@ -3,12 +3,14 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import Mathlib.Analysis.Real.Sqrt
-import Mathlib.Analysis.Calculus.Deriv.Pow
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Calculus.Deriv.Add
-import Mathlib.Analysis.SpecialFunctions.Sqrt
-import SingleSpectrum.CommonTactics
+module
+
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Analysis.Calculus.Deriv.Pow
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.Add
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import SingleSpectrum.CommonTactics
 
 /-! # Numerical inequalities for sparse cones
 
@@ -17,6 +19,8 @@ These are the explicit one-variable inequalities from Liu--Mubayi,
 The core threshold is used on the whole interval; the universal bound
 `p_H(x) ≤ 1 - ∑ x_i²` deals with the large-square-mass region.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

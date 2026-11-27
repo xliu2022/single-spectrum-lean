@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Basic
-import SingleSpectrum.Analysis.Simplex
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import SingleSpectrum.Hypergraph.Basic
+public import SingleSpectrum.Analysis.Simplex
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-! # Normalized hypergraph Lagrangians
 
@@ -14,6 +16,8 @@ The normalization is exactly that of the paper: `r!` times the sum of edge monom
 The maximum is taken over the ordinary finite probability simplex. On an empty
 vertex type this uses the real supremum of the empty set, which is zero.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

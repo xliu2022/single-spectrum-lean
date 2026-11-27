@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.SparseSequence
-import SingleSpectrum.Targets
-import SingleSpectrum.Turan.ConeClass
-import SingleSpectrum.Turan.FivePartClosure
+module
+
+public import SingleSpectrum.Construction.SparseSequence
+public import SingleSpectrum.Targets
+public import SingleSpectrum.Turan.ConeClass
+public import SingleSpectrum.Turan.FivePartClosure
 
 /-! # Assembling the three-uniform construction and analysis
 
@@ -19,6 +21,8 @@ B bound, and sparse-base assertion are proved in `Turan.DensityBridge`,
 are supplied in `Construction.Main`, together with the finite C5 certificate
 from `Certificate.C5.CertifiedDensity`.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 open Set Filter RGraph

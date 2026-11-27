@@ -3,12 +3,14 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.TemplateSubstitution
-import SingleSpectrum.Lagrangian.Restriction
-import SingleSpectrum.Turan.LagrangianLowerBound
-import SingleSpectrum.Hypergraph.CycleComponents
-import SingleSpectrum.Combinatorics.MultiProductColoring
-import Mathlib.Data.Fintype.Quotient
+module
+
+public import SingleSpectrum.Lagrangian.TemplateSubstitution
+public import SingleSpectrum.Lagrangian.Restriction
+public import SingleSpectrum.Turan.LagrangianLowerBound
+public import SingleSpectrum.Hypergraph.CycleComponents
+public import SingleSpectrum.Combinatorics.MultiProductColoring
+public import Mathlib.Data.Fintype.Quotient
 
 /-!
 # Cycle components of an optimal support
@@ -22,6 +24,8 @@ substitution on `V(H) × V(T)` realizes the same key inequality directly.
 The exact ordinary Turán density is used; the passage to the supremum of
 homomorphism-free Lagrangians follows from two-coverage of the tight cycle.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

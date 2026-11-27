@@ -3,17 +3,21 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.RawEncoding
-import Mathlib.Data.Fintype.Perm
-import SingleSpectrum.Certificate.C5.Block0
-import SingleSpectrum.Certificate.C5.Block1
-import SingleSpectrum.Certificate.C5.Block2
-import SingleSpectrum.Certificate.C5.Block3
-import SingleSpectrum.Certificate.C5.Block4
-import SingleSpectrum.Certificate.C5.Block5
-import SingleSpectrum.Certificate.C5.Block6
+module
+
+public import SingleSpectrum.Certificate.C5.RawEncoding
+public import Mathlib.Data.Fintype.Perm
+public import SingleSpectrum.Certificate.C5.Block0
+public import SingleSpectrum.Certificate.C5.Block1
+public import SingleSpectrum.Certificate.C5.Block2
+public import SingleSpectrum.Certificate.C5.Block3
+public import SingleSpectrum.Certificate.C5.Block4
+public import SingleSpectrum.Certificate.C5.Block5
+public import SingleSpectrum.Certificate.C5.Block6
 
 /-! # Pure integer computation of the symmetrized six-vertex certificate -/
+
+@[expose] public section
 
 namespace SingleSpectrum.C5Certificate
 open scoped BigOperators

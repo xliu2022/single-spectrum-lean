@@ -3,13 +3,17 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.UniformityTransfer
+module
+
+public import SingleSpectrum.Analysis.UniformityTransfer
 
 /-! # The crossing density for `q = r(r-1)+1`
 
 The lower bound above `1/2` is the finite collision/union-bound inequality,
 proved as an inequality for a product of `1-tᵢ` with nonnegative `tᵢ ≤ 1`.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 open Finset Set

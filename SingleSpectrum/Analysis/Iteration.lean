@@ -1,6 +1,8 @@
-import Mathlib.Topology.Instances.Real.Lemmas
-import Mathlib.Topology.Order.MonotoneConvergence
-import SingleSpectrum.CommonTactics
+module
+
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import Mathlib.Topology.Order.MonotoneConvergence
+public import SingleSpectrum.CommonTactics
 
 /-!
 # Iteration up to a first fixed point
@@ -10,6 +12,8 @@ Chen--Liu, *Intervals in the closure of the single-hypergraph Turán spectrum*.
 
 Author and maintainer: Xizhi Liu.
 -/
+
+@[expose] public section
 
 open Set Filter
 open scoped Topology

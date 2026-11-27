@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.PolynomialBounds
-import SingleSpectrum.Analysis.Iteration
-import SingleSpectrum.Analysis.GapFilling
+module
+
+public import SingleSpectrum.Analysis.PolynomialBounds
+public import SingleSpectrum.Analysis.Iteration
+public import SingleSpectrum.Analysis.GapFilling
 
 /-!
 # The complete real-analysis implication of Proposition 6.4
@@ -18,6 +20,8 @@ invariance will follow from Theorem 1.5 and the optimization reduction.
 All analytic ingredients, including fixed-point membership, spacing transfer,
 discarding finite initial segments, and gap filling, are proved here.
 -/
+
+@[expose] public section
 
 open Set Filter
 open scoped Topology

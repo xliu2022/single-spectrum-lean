@@ -3,13 +3,17 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Basic
+module
+
+public import SingleSpectrum.Hypergraph.Basic
 
 /-! # Uniform shadows
 
 The `s`-uniform shadow contains every `s`-set lying in an original edge.
 This is distinct from the binary shadow adjacency relation.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

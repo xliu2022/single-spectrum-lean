@@ -3,16 +3,20 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.ConeRecovery
-import SingleSpectrum.Combinatorics.TwoRoots
-import SingleSpectrum.Hypergraph.SparseIsolates
-import SingleSpectrum.Lagrangian.ConeIsolates
+module
+
+public import SingleSpectrum.Combinatorics.ConeRecovery
+public import SingleSpectrum.Combinatorics.TwoRoots
+public import SingleSpectrum.Hypergraph.SparseIsolates
+public import SingleSpectrum.Lagrangian.ConeIsolates
 
 /-! # Restoring the apex after majority recovery
 
 Isolated vertices of the root-deleted source are assigned distinct new base
 vertices. This is the final combinatorial step of Theorem 3.1.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

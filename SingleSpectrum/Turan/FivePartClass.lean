@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.ComponentLagrangian
-import SingleSpectrum.Lagrangian.Substitution
+module
+
+public import SingleSpectrum.Combinatorics.ComponentLagrangian
+public import SingleSpectrum.Lagrangian.Substitution
 
 /-!
 # The five-part avoidance class
@@ -13,6 +15,8 @@ The witnesses are actual legal colorings of finite three-graphs.  For color
 `j`, a homomorphism from `F j` whose entire image has color `j` is forbidden.
 This is precisely avoidance inside the subgraph induced by that color.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

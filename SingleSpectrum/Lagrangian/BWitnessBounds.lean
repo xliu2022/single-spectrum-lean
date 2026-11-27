@@ -3,14 +3,18 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.BPartition
-import SingleSpectrum.Combinatorics.BLabelWitness
+module
+
+public import SingleSpectrum.Lagrangian.BPartition
+public import SingleSpectrum.Combinatorics.BLabelWitness
 
 /-! # Growth and boundedness of weighted `B` witnesses
 
 The same exact weighted count both extends each witness and bounds its
 order. Together these give a contradiction above Lagrangian `4/9`.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

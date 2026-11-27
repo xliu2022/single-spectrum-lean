@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Turan.Basic
-import SingleSpectrum.Turan.AsymptoticNormalization
-import SingleSpectrum.Lagrangian.Sampling
+module
+
+public import SingleSpectrum.Turan.Basic
+public import SingleSpectrum.Turan.AsymptoticNormalization
+public import SingleSpectrum.Lagrangian.Sampling
 
 /-!
 # The Lagrangian lower bound for ordinary Turán density
@@ -14,6 +16,8 @@ This is the lower-bound direction of Lemma 2.1.  It is derived from finite
 weighted sampling and the actual injective-copy extremal numbers.  No
 blow-up invariance or supersaturation result is assumed.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

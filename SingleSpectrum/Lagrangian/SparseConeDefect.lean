@@ -3,11 +3,13 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.SparseConeBounds
-import SingleSpectrum.Lagrangian.Stationarity
-import SingleSpectrum.Lagrangian.Sparse
-import SingleSpectrum.Lagrangian.Codegree
-import SingleSpectrum.Lagrangian.Restriction
+module
+
+public import SingleSpectrum.Analysis.SparseConeBounds
+public import SingleSpectrum.Lagrangian.Stationarity
+public import SingleSpectrum.Lagrangian.Sparse
+public import SingleSpectrum.Lagrangian.Codegree
+public import SingleSpectrum.Lagrangian.Restriction
 
 /-! # Maximizing the sparse-cone defect
 
@@ -16,6 +18,8 @@ The square-mass constraint is avoided: universal polynomial bounds imply that
 every positive global maximum of the defect already lies in the low-mass
 region where the square root is differentiable.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 open Finset Set Filter

@@ -2,6 +2,24 @@
 
 **Source:** Wanfang Chen and Xizhi Liu, *Intervals in the closure of the single-hypergraph Turán spectrum*, supplied manuscript `Turan-spectrum-v61.pdf`.
 
+## Palomar statement and proof
+
+[Challenge.lean](Challenge.lean) states Theorem 1.1 using finite sets of
+edges, an injective map on all vertices, and the limit of normalized
+extremal numbers. For each uniformity at least three, the closure of the
+resulting set of densities contains a nondegenerate closed interval.
+[Solution.lean](Solution.lean) identifies the two definitions of the
+extremal number and applies the library's convergence and interval theorems.
+The single theorem selected in [comparator.json](comparator.json) is
+`SingleSpectrum.interval_in_closure_of_single_turan_densities`.
+
+[formalization.yaml](formalization.yaml) records the source, authorship,
+GPT assistance, review status and scope. Each push to `main` runs the
+[Linux verification workflow](https://github.com/xliu2022/single-spectrum-lean/actions/workflows/verify.yml).
+The workflow builds the independent modules, audits the proof declarations,
+and runs Comparator with Lean and NanoDa. The run for a given commit supplies
+that revision's verification results.
+
 ## Verified main theorem
 
 The development proves the paper's main theorem as
@@ -26,11 +44,13 @@ theorem paper_main : PaperMainStatement :=
 The retained `paper_main_of_…` lemmas expose reusable mathematical
 interfaces; their parameters are all supplied in `paper_main`.
 
-## Acceptance record
+## Verification of the original source snapshot
 
 The archived [verification report](verification/runs/20261127T101746.308082Z-5/report.json)
 records `verification_passed=true` and `main_theorem_proved=true` for the
-unchanged source snapshot checked in that run.
+unchanged source snapshot checked in that run, preserved at commit
+[`a05bcf6`](https://github.com/xliu2022/single-spectrum-lean/commit/a05bcf61c18bad22a9ee400edd223997929c64a9).
+This record predates the module-system migration and the independent Challenge.
 
 | Item | Recorded result |
 | --- | --- |
@@ -98,6 +118,13 @@ lake exe cache get
 LEAN_NUM_THREADS=1 python3 scripts/verify.py
 ```
 
+On Linux with Bubblewrap installed, run the same comparison as the workflow:
+
+```sh
+export PATH="$(lean --print-prefix)/bin:$PATH"
+lake comparator --config comparator.json
+```
+
 The verifier builds every project module serially with
 `lake --fail-fast build +Module:olean`. It then runs the genuine default
 build as `lake --rehash --fail-fast build`, rehashing the aggregate once
@@ -115,8 +142,9 @@ integer C5 certificate does not require a numerical optimizer.
 Every accepted theorem has a Lean proof term. Only `propext`,
 `Classical.choice` and `Quot.sound` are permitted. The complete audit
 includes private and generated declarations and rejects `sorryAx`, custom
-axioms and compiler-dependent native-decision axioms. No `sorry` or
-`native_decide` is used.
+axioms and compiler-dependent native-decision axioms. The only `sorry` is
+the deliberate statement hole in the independent Challenge. All Solution
+proofs are provided by the proof development.
 
 The numerical C5 search proposed integer data. Its floating-point output
 is outside the proof boundary. Exact Gram identities, graph semantics,

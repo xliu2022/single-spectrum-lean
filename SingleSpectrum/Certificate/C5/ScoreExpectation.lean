@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.FlagSampling
-import SingleSpectrum.Certificate.C5.Score
-import SingleSpectrum.Certificate.C5.GramData
+module
+
+public import SingleSpectrum.Lagrangian.FlagSampling
+public import SingleSpectrum.Certificate.C5.Score
+public import SingleSpectrum.Certificate.C5.GramData
 
 /-! # Nonnegative expectation of the exact C5 certificate score
 
@@ -15,6 +17,8 @@ vertices. Every bit-index identification is checked on the explicit finite
 coordinate maps, while the expectation calculation is the general finite
 positive-kernel theorem.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.C5Certificate
 open RGraph

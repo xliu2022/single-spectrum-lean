@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Turan.ReinforcedClass
-import SingleSpectrum.Combinatorics.ColumnReduction
-import SingleSpectrum.Hypergraph.RestrictionMaps
-import SingleSpectrum.Combinatorics.EdgeMatching
+module
+
+public import SingleSpectrum.Turan.ReinforcedClass
+public import SingleSpectrum.Combinatorics.ColumnReduction
+public import SingleSpectrum.Hypergraph.RestrictionMaps
+public import SingleSpectrum.Combinatorics.EdgeMatching
 
 /-!
 # Transferring reinforced color classes through a product
@@ -17,6 +19,8 @@ columns are illegal; the final product theorem obtains this from the proved
 color-count lemma. The first color class is handled on its nonisolated
 support and then extended by isolated vertices.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

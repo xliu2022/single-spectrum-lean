@@ -3,15 +3,17 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import Mathlib.Algebra.Order.BigOperators.Expect
-import Mathlib.Analysis.Convex.Jensen
-import Mathlib.Analysis.Convex.Mul
-import Mathlib.Data.Fin.Tuple.Basic
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.SplitIfs
+module
+
+public import Mathlib.Algebra.Order.BigOperators.Expect
+public import Mathlib.Analysis.Convex.Jensen
+public import Mathlib.Analysis.Convex.Mul
+public import Mathlib.Data.Fin.Tuple.Basic
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.SplitIfs
 
 /-! # Finite complete-box density
 
@@ -19,6 +21,8 @@ Repeated finite Jensen inequalities give the complete multipartite
 homomorphism-density bound. This elementary analytic statement is the
 supersaturation ingredient for finite hypergraph blow-ups.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 open scoped BigOperators

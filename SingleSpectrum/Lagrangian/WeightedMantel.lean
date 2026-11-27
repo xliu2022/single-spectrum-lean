@@ -3,14 +3,18 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.Sampling
-import Mathlib.Data.Fin.Embedding
+module
+
+public import SingleSpectrum.Lagrangian.Sampling
+public import Mathlib.Data.Fin.Embedding
 
 /-! # Weighted Mantel's theorem for finite two-graphs
 
 The minimum optimal support is two-covered, so in uniformity two it is a
 clique. A triangle-free support therefore has at most two vertices.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.Sparse
-import SingleSpectrum.Analysis.SymmetricSums
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+module
+
+public import SingleSpectrum.Lagrangian.Sparse
+public import SingleSpectrum.Analysis.SymmetricSums
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-! # Weighted link estimates from bounded codegree
 
@@ -13,6 +15,8 @@ The sum of the weighted vertex links is a sum over pair incidences in edges.
 Two applications of the finite Cauchy--Schwarz inequality and codegree at most
 two give the squared estimate used in the sparse-cone argument.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

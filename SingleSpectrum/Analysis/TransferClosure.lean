@@ -3,10 +3,14 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.TransferRange
-import SingleSpectrum.Targets
+module
+
+public import SingleSpectrum.Analysis.TransferRange
+public import SingleSpectrum.Targets
 
 /-! # Extending the actual transfer map from densities to their closure -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

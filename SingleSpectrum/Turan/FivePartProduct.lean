@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Turan.FivePartClass
-import SingleSpectrum.Turan.Classes
+module
+
+public import SingleSpectrum.Turan.FivePartClass
+public import SingleSpectrum.Turan.Classes
 
 /-!
 # Finite-product exclusion for the five-part avoidance class
@@ -15,6 +17,8 @@ on the tight-five-cycle Turán density remains an explicit parameter; its
 independent finite certificate is supplied by `Certificate.C5.CertifiedDensity`
 in `Construction.Main`.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

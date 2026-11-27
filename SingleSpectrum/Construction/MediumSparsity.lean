@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.LocalRepair
-import Mathlib.Analysis.Complex.Exponential
-import Mathlib.Algebra.Order.Field.GeomSum
-import Mathlib.Data.Nat.Cast.Order.Field
+module
+
+public import SingleSpectrum.Construction.LocalRepair
+public import Mathlib.Analysis.Complex.Exponential
+public import Mathlib.Algebra.Order.Field.GeomSum
+public import Mathlib.Data.Nat.Cast.Order.Field
 
 /-!
 # The medium-set union bound in Lemma 4.1
@@ -17,6 +19,8 @@ is at most `2⁻ˢ`. The finite geometric sum is at most one half. This fixed
 bound suffices for the first-moment selection and avoids unnecessary
 asymptotic probability notation.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

@@ -3,9 +3,13 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Steiner
+module
+
+public import SingleSpectrum.Hypergraph.Steiner
 
 /-! # The exact edge count of a Steiner triple system -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import Mathlib.Basic.Real.Basic
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 /-! # Finite quadratic kernels
 
@@ -14,6 +16,8 @@ independent samples with the same weights and the same feature map. The
 statement uses finite sums and also applies to Gram matrices with rational
 or integer entries after casting them to the reals.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 open scoped BigOperators Classical

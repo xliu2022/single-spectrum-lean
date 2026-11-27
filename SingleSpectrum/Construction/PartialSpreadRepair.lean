@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.PartialSpread
-import SingleSpectrum.Construction.SpreadTripleRepair
-import SingleSpectrum.Construction.SparseSequence
+module
+
+public import SingleSpectrum.Construction.PartialSpread
+public import SingleSpectrum.Construction.SpreadTripleRepair
+public import SingleSpectrum.Construction.SparseSequence
 
 /-!
 # Lemma 4.1 from dense spread partial systems
@@ -15,6 +17,8 @@ Two samples with `33 N²/200 - 1` edges, followed by a total repair cost of
 at most `N²/64`, still have more than `5 N²/16` edges for `N ≥ 64`.
 No padding, pair coverage, or congruence restriction is used here.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

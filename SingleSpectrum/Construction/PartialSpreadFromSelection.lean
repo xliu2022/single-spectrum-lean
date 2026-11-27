@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.PartialSpread
-import SingleSpectrum.Probability.SequentialSpread
+module
+
+public import SingleSpectrum.Construction.PartialSpread
+public import SingleSpectrum.Probability.SequentialSpread
 
 /-!
 # Conditioning a successful finite selection
@@ -14,6 +16,8 @@ at least one half into an actual partial spread distribution. The success
 probability remains an explicit premise of this elementary conditioning
 lemma; it is not asserted for a triangle-removal process in this file.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

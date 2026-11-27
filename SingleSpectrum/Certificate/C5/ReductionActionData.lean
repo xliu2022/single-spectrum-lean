@@ -3,13 +3,18 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.RawTables
+module
+
+public import SingleSpectrum.Certificate.C5.RawTables
 
 /-! # Packed rows for the explicit reduction-witness permutation actions
 
 Each 100-bit row records the action on the 20 triples.  The data themselves
 are not trusted: ReductionAction verifies every one of their 14400 entries.
 -/
+
+@[expose] public section
+
 namespace SingleSpectrum.C5Certificate
 
 def reductionActionRows0 : LookupTree Nat :=

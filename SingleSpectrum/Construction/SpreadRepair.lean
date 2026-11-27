@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.SpreadUnion
-import SingleSpectrum.Construction.SpreadTripleRepair
-import SingleSpectrum.Construction.MediumSparsity
-import SingleSpectrum.Hypergraph.SteinerCounting
+module
+
+public import SingleSpectrum.Construction.SpreadUnion
+public import SingleSpectrum.Construction.SpreadTripleRepair
+public import SingleSpectrum.Construction.MediumSparsity
+public import SingleSpectrum.Hypergraph.SteinerCounting
 
 /-!
 # A sparse base from a spread Steiner distribution
@@ -16,6 +18,8 @@ number of local records have expectation linear in `N`. The exceptional
 medium-set event has weight at most one half. A direct first-moment argument
 therefore produces an outcome with total deletion cost at most `N²/64`.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

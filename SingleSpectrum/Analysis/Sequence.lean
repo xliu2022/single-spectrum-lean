@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import Mathlib.Analysis.SpecificLimits.Basic
-import SingleSpectrum.CommonTactics
+module
+
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import SingleSpectrum.CommonTactics
 
 /-! # Cubic approximation errors and spacing
 
@@ -12,6 +14,8 @@ This is the real-sequence part of Section 4.  The input is an explicit error
 bound, so the result can be applied to the cone values without an asymptotic
 notation layer. Indices use `n+1` to avoid artificial division-by-zero cases.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 open Filter

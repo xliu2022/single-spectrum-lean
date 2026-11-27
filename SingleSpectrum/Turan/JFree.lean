@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.JFree
-import SingleSpectrum.Turan.LagrangianLowerBound
+module
+
+public import SingleSpectrum.Lagrangian.JFree
+public import SingleSpectrum.Turan.LagrangianLowerBound
 
 /-!
 # The ordinary Turán density bound for the three-edge four-vertex hypergraph
@@ -13,6 +15,8 @@ The weighted neighborhood argument proves the one-third bound directly.
 The two-covered density--Lagrangian identity transfers it to the ordinary
 injective-copy Turán density, without an external de Caen theorem.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

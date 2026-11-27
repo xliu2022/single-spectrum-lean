@@ -3,11 +3,15 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.SparseRelabel
-import SingleSpectrum.Construction.SparseSequence
-import Mathlib.Data.Fin.Embedding
+module
+
+public import SingleSpectrum.Hypergraph.SparseRelabel
+public import SingleSpectrum.Construction.SparseSequence
+public import Mathlib.Data.Fin.Embedding
 
 /-! # Padding admissible orders by at most three isolated vertices -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

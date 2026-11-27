@@ -5,7 +5,11 @@ snapshot through a real Lake build, a complete declaration axiom audit and
 an exact main-theorem typecheck. Preparing the driver, generating an
 aggregate import or passing a preflight is not a proof of the main theorem.
 
-## Recorded successful run
+## Recorded run of the original source snapshot
+
+The following counts refer to source commit `a05bcf61c18bad22a9ee400edd223997929c64a9`.
+The [workflow](https://github.com/xliu2022/single-spectrum-lean/actions/workflows/verify.yml)
+provides the build, proof audit and Comparator results for subsequent commits.
 
 The [archived report](../verification/runs/20261127T101746.308082Z-5/report.json)
 records the following accepted run:
@@ -42,8 +46,9 @@ The driver checks all of the following before recording completion:
 1. `lean-toolchain`, the Mathlib requirement, and the package manifest match
    the pinned Lean `v4.35.0-rc2` and Mathlib revision
    `065356127b1dc0016f66b7283ce0ce2c4055aa55`.
-2. Every `.lean` file below `SingleSpectrum/` belongs to the import closure
-   of `SingleSpectrum.lean`, with no missing project dependency or cycle.
+2. Every library module belongs to the import closure of `SingleSpectrum.lean`.
+   The verifier also builds and audits `Solution.lean`. The independent
+   Challenge is a separate default Lake target.
 3. The actual Lean executable and Mathlib checkout match those pins, and
    Mathlib has no tracked modifications.
 4. Every project module builds successfully using the normal serial module
@@ -56,11 +61,15 @@ The driver checks all of the following before recording completion:
 6. The exact `audit/MainTheorem.lean` program actually exits successfully:
 
    ```lean
+   module
+
    import SingleSpectrum
+   import Solution
 
    example : SingleSpectrum.PaperMainStatement := SingleSpectrum.paper_main
 
    #print axioms SingleSpectrum.paper_main
+   #print axioms SingleSpectrum.interval_in_closure_of_single_turan_densities
    ```
 
 7. The source-file set and SHA-256 hashes are unchanged across the run.
@@ -72,9 +81,11 @@ particular, an axiom audit of a conditional theorem does not discharge its
 parameters, and an absent `paper_main` cannot pass the exact typecheck.
 Kernel-checked `decide` auxiliaries are included by module ownership;
 `native_decide`, custom axioms, and unfinished proof escapes are rejected.
-The audit files intentionally omit the new Lean `module` header: in this
-legacy import mode, Lean loads all transitive modules and their private
-declarations. The environment is inspected in its private view as well.
+Every Lean source uses the module system. The all-declaration audit explicitly
+imports each proof module with `import all`, which includes private helpers
+and generated decision proofs. The driver checks that the list covers the
+whole proof library and the Solution. Comparator separately matches the
+independent Challenge and Solution and rechecks the exported proof.
 
 ## Preparation without running Lean
 

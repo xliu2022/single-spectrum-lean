@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.Block3Data
-import SingleSpectrum.Certificate.C5.IntegerTables
-import Mathlib.Tactic.FinCases
+module
+
+public import SingleSpectrum.Certificate.C5.Block3Data
+public import SingleSpectrum.Certificate.C5.IntegerTables
+public import Mathlib.Tactic.FinCases
 
 /-! # Exact integer Gram certificate, block 3
 
@@ -13,6 +15,9 @@ The balanced integer lookup tables are elaborated in the separate data
 module. All identities below are checked by the kernel on their entries.
 Each row is verified separately to bound reduction memory.
 -/
+
+@[expose] public section
+
 set_option maxRecDepth 16384
 set_option maxHeartbeats 0
 

@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.TriangleHistory
-import SingleSpectrum.Probability.SequentialSpread
+module
+
+public import SingleSpectrum.Construction.TriangleHistory
+public import SingleSpectrum.Probability.SequentialSpread
 
 /-!
 # The spread bound of the actual stopped process
@@ -13,6 +15,8 @@ The transition estimate for one specified new triple is `10⁸/N³`.
 The adaptive one-element selection theorem and the quadratic time horizon
 give the required `10⁸/N` spread bound before success conditioning.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

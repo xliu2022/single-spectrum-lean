@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.FiniteChecks
-import SingleSpectrum.Certificate.C5.CycleWitnesses
-import SingleSpectrum.Certificate.C5.Score
-import SingleSpectrum.Lagrangian.FlagSampling
+module
+
+public import SingleSpectrum.Certificate.C5.FiniteChecks
+public import SingleSpectrum.Certificate.C5.CycleWitnesses
+public import SingleSpectrum.Certificate.C5.Score
+public import SingleSpectrum.Lagrangian.FlagSampling
 
 /-! # Soundness of the finite case cover
 
@@ -16,6 +18,8 @@ contains either a concrete forbidden-cycle map or a concrete isomorphism
 to one of the 835 representatives. The bounds for those representatives
 are separate finite verification obligations.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.C5Certificate
 open RGraph

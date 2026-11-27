@@ -3,12 +3,16 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.SingleRoot
+module
+
+public import SingleSpectrum.Lagrangian.SingleRoot
 
 /-! # Two copies of the three-edge configuration with different roots
 
 This is the actual finite-hypergraph statement of Lemma 3.2.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

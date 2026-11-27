@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.Sampling
+module
+
+public import SingleSpectrum.Lagrangian.Sampling
 
 /-! # Restricting probability vectors to their positive support
 
@@ -11,6 +13,8 @@ Zero extension preserves both the edge polynomial and every coordinate sum
 whose summand vanishes at zero. This allows a maximum on a closed simplex to
 be transported to a full-support maximum on a smaller hypergraph.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

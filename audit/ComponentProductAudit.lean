@@ -1,3 +1,5 @@
+module
+
 import SingleSpectrum.Combinatorics.MultiProductColoring
 
 #print axioms SingleSpectrum.legal_tightFiveCycle_constant_or_injective

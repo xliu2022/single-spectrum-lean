@@ -3,17 +3,21 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.TriangleDriftBounds
-import Mathlib.Analysis.SpecialFunctions.Exp
-import Mathlib.Data.Nat.Cast.Order.Field
-import Mathlib.Order.Filter.AtTopBot.Archimedean
-import Mathlib.Tactic.Convert
+module
+
+public import SingleSpectrum.Analysis.TriangleDriftBounds
+public import Mathlib.Analysis.SpecialFunctions.Exp
+public import Mathlib.Data.Nat.Cast.Order.Field
+public import Mathlib.Order.Filter.AtTopBot.Archimedean
+public import Mathlib.Tactic.Convert
 
 /-! # Parameters for the finite triangle-removal process
 
 The process stops after a fixed positive fraction of the quadratic number
 of potential edges. All analytic constants are fixed, independent of `N`.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 open Filter

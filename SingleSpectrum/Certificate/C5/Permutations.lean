@@ -3,14 +3,19 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.RawEncoding
-import SingleSpectrum.Certificate.C5.RawTables
+module
+
+public import SingleSpectrum.Certificate.C5.RawEncoding
+public import SingleSpectrum.Certificate.C5.RawTables
 
 /-! # Explicit permutation witnesses for finite case reductions
 
 Each stored permutation carries two inverse identities checked by the kernel.
 These tables are not used to assume completeness of the symmetric group.
 -/
+
+@[expose] public section
+
 set_option maxRecDepth 8192
 set_option maxHeartbeats 0
 

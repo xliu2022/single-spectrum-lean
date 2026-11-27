@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Turan.ReinforcedColumnReduction
-import SingleSpectrum.Hypergraph.GeneralProductShadow
+module
+
+public import SingleSpectrum.Turan.ReinforcedColumnReduction
+public import SingleSpectrum.Hypergraph.GeneralProductShadow
 
 /-!
 # Finite-product exclusion in higher uniformity
@@ -19,6 +21,8 @@ The numerical assumption is exactly `π(F) < crossingDensity (k+3)`; neither
 the class conclusion nor any coloring classification is an input to the
 final theorem.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

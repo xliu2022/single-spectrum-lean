@@ -4838,5 +4838,6 @@
     "scripts/verify.py": "69b9cf8611f5c0f05ba2f8b5d8ef577c1fa97e28c65bac2e05b5535f9d7ceaf4"
   },
   "source_changes": [],
-  "finished_at_utc": "2026-11-27T10:24:00.139055+00:00"
+  "finished_at_utc": "2026-11-27T10:24:00.139055+00:00",
+  "source_commit": "a05bcf61c18bad22a9ee400edd223997929c64a9"
 }

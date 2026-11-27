@@ -3,12 +3,14 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.ThreeUniform
-import SingleSpectrum.Construction.PartialSpreadExistence
-import SingleSpectrum.Turan.UniformityTransfer
-import SingleSpectrum.Turan.DensityBridge
-import SingleSpectrum.Turan.BFree
-import SingleSpectrum.Certificate.C5.CertifiedDensity
+module
+
+public import SingleSpectrum.Construction.ThreeUniform
+public import SingleSpectrum.Construction.PartialSpreadExistence
+public import SingleSpectrum.Turan.UniformityTransfer
+public import SingleSpectrum.Turan.DensityBridge
+public import SingleSpectrum.Turan.BFree
+public import SingleSpectrum.Certificate.C5.CertifiedDensity
 
 /-! # Unconditional assembly of the paper's main theorem
 
@@ -18,6 +20,8 @@ the analytic, hypergraph, finite-probability, finite-product, and exact finite
 certificate constructions in this project. The intermediate assembly lemmas
 retain explicit inputs for reuse.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

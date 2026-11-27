@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.RawTables
+module
+
+public import SingleSpectrum.Certificate.C5.RawTables
 
 /-! # Pure packed actions in the actual Mathlib permutation order
 
@@ -11,6 +13,9 @@ Each row contains twenty five-bit indices. The proof module verifies every
 index against the image of the corresponding actual triple; this data module
 contains no proof of that correspondence.
 -/
+
+@[expose] public section
+
 set_option maxRecDepth 32768
 namespace SingleSpectrum.C5Certificate
 

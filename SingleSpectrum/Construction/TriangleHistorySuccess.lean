@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.TriangleHistoryConcentration
-import SingleSpectrum.Construction.TriangleKernelDrift
+module
+
+public import SingleSpectrum.Construction.TriangleHistoryConcentration
+public import SingleSpectrum.Construction.TriangleKernelDrift
 
 /-!
 # Positive probability of completing the triangle-removal horizon
@@ -15,6 +17,8 @@ noise, deterministic first-exit tracking proves that every state remains
 good. Thus the process really selects the entire prescribed number of
 triples with probability at least one half.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

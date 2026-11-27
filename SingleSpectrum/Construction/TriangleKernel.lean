@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.TriangleRemovalCounting
-import SingleSpectrum.Analysis.TriangleProcessParameters
-import SingleSpectrum.Probability.FiniteHistorySupport
+module
+
+public import SingleSpectrum.Hypergraph.TriangleRemovalCounting
+public import SingleSpectrum.Analysis.TriangleProcessParameters
+public import SingleSpectrum.Probability.FiniteHistorySupport
 
 /-!
 # The actual stopped triangle-removal kernel
@@ -16,6 +18,8 @@ neighbor estimates. A step chooses uniformly among its available triples.
 If the state is not good, it stays fixed. Its edge count then lags behind
 the next time index, so the process cannot restart after stopping.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

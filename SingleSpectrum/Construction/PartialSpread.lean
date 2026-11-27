@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.SpreadTriple
+module
+
+public import SingleSpectrum.Construction.SpreadTriple
 
 /-!
 # The weaker partial-system spread statement
@@ -14,6 +16,8 @@ triples in every sample, and a `K/N` spread bound. It has no congruence
 restriction on `N`. This file defines the proposition; it does not assert
 the existence of such distributions or assume quasirandom preservation.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

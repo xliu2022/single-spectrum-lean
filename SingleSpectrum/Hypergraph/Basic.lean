@@ -3,17 +3,21 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import Mathlib.Data.Finset.Card
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Data.FunLike.Basic
-import SingleSpectrum.CommonTactics
+module
+
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Data.FunLike.Basic
+public import SingleSpectrum.CommonTactics
 
 /-! # Finite uniform hypergraphs and their homomorphisms
 
 Edges are finite sets, so a homomorphism must preserve the cardinality of each edge.
 In particular, it is injective on each edge, although not necessarily on the vertex set.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

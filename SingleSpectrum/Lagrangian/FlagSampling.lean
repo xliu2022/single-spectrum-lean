@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.FiniteGram
-import SingleSpectrum.Lagrangian.Sampling
-import Mathlib.Logic.Equiv.Fin.Basic
-import Mathlib.Data.Fintype.Perm
+module
+
+public import SingleSpectrum.Analysis.FiniteGram
+public import SingleSpectrum.Lagrangian.Sampling
+public import Mathlib.Logic.Equiv.Fin.Basic
+public import Mathlib.Data.Fintype.Perm
 
 /-! # Exact finite flag averaging
 
@@ -16,6 +18,8 @@ have nonnegative expectation. Symmetrizing over sample positions preserves
 this expectation, and any pointwise edge-count certificate then bounds the
 actual hypergraph edge polynomial.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 open scoped BigOperators

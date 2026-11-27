@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.SmallConfigurations
-import SingleSpectrum.Lagrangian.Sampling
-import SingleSpectrum.Turan.Basic
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+module
+
+public import SingleSpectrum.Hypergraph.SmallConfigurations
+public import SingleSpectrum.Lagrangian.Sampling
+public import SingleSpectrum.Turan.Basic
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # A weighted one-third bound for the three-edge four-vertex hypergraph
@@ -15,6 +17,8 @@ If `J={012,013,023}` has no homomorphism into a 3-graph `H`, then the three
 pair-neighborhoods of each edge are disjoint.  Weighted Cauchy--Schwarz and
 a second-moment count prove `H.lagrangian ≤ 1/3`.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

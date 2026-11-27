@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.ConeClosure
-import SingleSpectrum.Turan.ProductCriterion
+module
+
+public import SingleSpectrum.Combinatorics.ConeClosure
+public import SingleSpectrum.Turan.ProductCriterion
 
 /-! # Admissible cones belong to the closed single-forbidden spectrum
 
@@ -14,6 +16,8 @@ under inverse homomorphisms, product exclusion, and exact Lagrangian supremum
 are proved here. The density bridge and the ordinary Turán upper bound for
 `fourEdgeB` remain explicit arguments of the final theorem.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

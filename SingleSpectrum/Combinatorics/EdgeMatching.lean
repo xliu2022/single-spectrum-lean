@@ -3,10 +3,14 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.GeneralColoringExtension
-import Mathlib.Logic.Equiv.Fintype
+module
+
+public import SingleSpectrum.Combinatorics.GeneralColoringExtension
+public import Mathlib.Logic.Equiv.Fintype
 
 /-! # Extending partial matchings between uniform edges -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

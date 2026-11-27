@@ -3,14 +3,18 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import Mathlib.Data.Fin.Basic
-import Mathlib.Tactic.FinCases
+module
+
+public import Mathlib.Data.Fin.Basic
+public import Mathlib.Tactic.FinCases
 
 /-! # Combining bounded-memory finite certificate checks
 
 Each chunk is a separate kernel-checked proposition. This elementary
 indexing lemma combines the chunks without increasing the trusted base.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.C5Certificate
 

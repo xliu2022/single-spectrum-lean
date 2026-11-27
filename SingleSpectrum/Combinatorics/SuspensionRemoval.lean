@@ -3,15 +3,19 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.SuspensionAnchors
-import SingleSpectrum.Lagrangian.UniformShadow
-import SingleSpectrum.Turan.LagrangianLowerBound
+module
+
+public import SingleSpectrum.Combinatorics.SuspensionAnchors
+public import SingleSpectrum.Lagrangian.UniformShadow
+public import SingleSpectrum.Turan.LagrangianLowerBound
 
 /-! # Removing suspension anchors from a product homomorphism
 
 This module proves the actual finite-hypergraph construction underlying
 Lemma 7.2. Isolated vertices are retained throughout the construction.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

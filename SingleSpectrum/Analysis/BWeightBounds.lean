@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Mathlib.Basic.Real.Basic
+module
+
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Mathlib.Basic.Real.Basic
 
 /-! # Exact scalar estimates for the four-edge `B` bound
 
@@ -14,6 +16,8 @@ Pikhurko and Simonovits (2003). The entire second neighborhood may be used:
 its mass need only be at least the original lower bound. No asymptotic
 error term or fractional splitting of vertices is required.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

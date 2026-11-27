@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.FlagSampling
-import SingleSpectrum.Turan.DensityBridge
+module
+
+public import SingleSpectrum.Lagrangian.FlagSampling
+public import SingleSpectrum.Turan.DensityBridge
 
 /-! # Finite positive-kernel certificates for ordinary Turán density
 
@@ -13,6 +15,8 @@ into an upper bound for the ordinary injective-copy Turán density. The
 pointwise certificate is needed only on ordinary forbidden-free sample
 graphs. No injectivity of the independent samples is required.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 open scoped BigOperators

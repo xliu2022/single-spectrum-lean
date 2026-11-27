@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Turan.SuspensionClass
-import SingleSpectrum.Lagrangian.LegalColorCount
-import SingleSpectrum.Analysis.UniformityTransfer
-import SingleSpectrum.Hypergraph.Reinforced
+module
+
+public import SingleSpectrum.Turan.SuspensionClass
+public import SingleSpectrum.Lagrangian.LegalColorCount
+public import SingleSpectrum.Analysis.UniformityTransfer
+public import SingleSpectrum.Hypergraph.Reinforced
 
 /-! # The reinforced legal-coloring class
 
@@ -14,6 +16,8 @@ The first induced color class belongs to the actual suspension-avoidance
 class; all other induced color classes have no edges. This is `S_F` in
 Section 7.2, with `n+1` colors and uniformity `k+3`.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

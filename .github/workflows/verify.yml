@@ -1,0 +1,67 @@
+name: Verify the single-hypergraph spectrum theorem
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 360
+    env:
+      LEAN_NUM_THREADS: "1"
+      MATHLIB_NO_CACHE_ON_UPDATE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        with:
+          auto-config: false
+          use-mathlib-cache: false
+          use-github-cache: false
+      - name: Fetch pinned Mathlib dependencies
+        run: |
+          mapfile -t modules < <(git grep -hE '^((public|meta) +)*import +Mathlib' -- '*.lean' | awk '{print $NF}' | sort -u)
+          lake exe cache get "${modules[@]}"
+      - name: Restore project build artifacts
+        id: cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .lake/build
+          key: proof-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ github.sha }}
+          restore-keys: proof-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-
+      - name: Build the Challenge and verify the proof and all its axioms
+        id: proof
+        run: |
+          lake build Challenge
+          python3 scripts/verify.py
+      - name: Save compiled project modules
+        if: ${{ !cancelled() && steps.proof.outcome != 'skipped' && steps.cache.outputs.cache-hit != 'true' }}
+        uses: actions/cache/save@v4
+        with:
+          path: .lake/build
+          key: ${{ steps.cache.outputs.cache-primary-key }}
+      - name: Compare the statement and replay the proof in Lean and NanoDa
+        if: ${{ !cancelled() && steps.proof.outcome == 'success' }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y bubblewrap
+          export PATH="$(lean --print-prefix)/bin:$PATH"
+          lake comparator --config comparator.json
+      - name: Save the verification report and command logs
+        if: ${{ !cancelled() && steps.proof.outcome != 'skipped' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: lean-verification
+          path: |
+            verification/report.json
+            verification/runs/

@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.RawScore
-import Mathlib.Data.Fintype.Pi
+module
+
+public import SingleSpectrum.Certificate.C5.RawScore
+public import Mathlib.Data.Fintype.Pi
 
 /-! # Arithmetic packing for the four-bit and six-bit score indices
 
@@ -13,6 +15,9 @@ closed checks identify explicit arithmetic packing with the original
 little-endian `bitsOfFn` construction. The selection lemmas then hold for
 every graph bitvector and every choice of indices.
 -/
+
+@[expose] public section
+
 set_option maxRecDepth 16384
 set_option maxHeartbeats 0
 

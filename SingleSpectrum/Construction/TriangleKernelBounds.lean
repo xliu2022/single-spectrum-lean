@@ -3,9 +3,13 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.TriangleKernel
+module
+
+public import SingleSpectrum.Construction.TriangleKernel
 
 /-! # Rare-change and specified-triple bounds for the actual finite kernel -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

@@ -3,14 +3,18 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.Suspension
-import Mathlib.Analysis.Convex.SpecificFunctions.Basic
+module
+
+public import SingleSpectrum.Lagrangian.Suspension
+public import Mathlib.Analysis.Convex.SpecificFunctions.Basic
 
 /-! # A common vertex forces Lagrangian below one half
 
 The sharp bound for an `(n + 1)`-uniform hypergraph whose edges all contain
 one vertex is `(n / (n + 1))^n`. The strict half bound applies when `n ≥ 2`.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

@@ -1,3 +1,5 @@
+module
+
 import SingleSpectrum.Analysis.IntervalFromSequence
 
 #check SingleSpectrum.fixedPoint_base

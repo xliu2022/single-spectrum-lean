@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Turan.Basic
-import Mathlib.Data.Set.Countable
+module
+
+public import SingleSpectrum.Turan.Basic
+public import Mathlib.Data.Set.Countable
 
 /-!
 # The spectrum of single forbidden hypergraphs
@@ -13,6 +15,8 @@ The ordinary single-hypergraph spectrum is countable and lies in `[0,1)`.
 Its topological closure is a separate definition: the interval theorem in the
 paper concerns this closure, not the countable spectrum itself.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

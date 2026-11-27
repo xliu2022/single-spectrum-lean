@@ -3,14 +3,18 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Sparsity
-import SingleSpectrum.Hypergraph.LegalColoring
-import Mathlib.Combinatorics.Enumerative.DoubleCounting
+module
+
+public import SingleSpectrum.Hypergraph.Sparsity
+public import SingleSpectrum.Hypergraph.LegalColoring
+public import Mathlib.Combinatorics.Enumerative.DoubleCounting
 
 /-! # Finite counting lemmas for majority recovery
 
 These are the codegree and incidence arguments in Lemma 3.4.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

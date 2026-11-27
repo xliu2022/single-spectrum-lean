@@ -3,15 +3,19 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Basic
-import Mathlib.Logic.Embedding.Basic
-import Mathlib.Data.Fintype.Sigma
+module
+
+public import SingleSpectrum.Hypergraph.Basic
+public import Mathlib.Logic.Embedding.Basic
+public import Mathlib.Data.Fintype.Sigma
 
 /-! # The actual five-part hypergraph construction
 
 Each part retains its internal edges. Every triple meeting three distinct parts
 is added. A triple meeting precisely two parts is absent.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.SmallConfigurations
-import SingleSpectrum.Hypergraph.Shadow
+module
+
+public import SingleSpectrum.Hypergraph.SmallConfigurations
+public import SingleSpectrum.Hypergraph.Shadow
 
 /-!
 # Extending a rainbow cycle column through a product
@@ -13,6 +15,8 @@ This file proves Lemma 5.2 for actual hypergraphs and their binary categorical
 product.  Shadow connectivity is represented by finite reflexive-transitive
 paths, so each propagation step is explicit.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.RecoveryCounting
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import SingleSpectrum.Combinatorics.RecoveryCounting
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Data.Fin.Tuple.Basic
 
 /-! # The finite majority-obstruction pattern
 
@@ -13,6 +15,8 @@ After the three majority rows fail to have distinct representatives, their
 leaf columns have the form `(mᵢ,mᵢ,nᵢ)`.  This module proves the counting
 contradiction for that actual finite pattern.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

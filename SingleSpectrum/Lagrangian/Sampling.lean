@@ -3,16 +3,20 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.Support
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.Fin.Tuple.Basic
-import Mathlib.Logic.Equiv.Prod
+module
+
+public import SingleSpectrum.Lagrangian.Support
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.Fin.Tuple.Basic
+public import Mathlib.Logic.Equiv.Prod
 
 /-! # Independent finite sampling and edge polynomials
 
 All expectations in this module are finite weighted sums. No measure-space
 assumption or probabilistic oracle is used.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

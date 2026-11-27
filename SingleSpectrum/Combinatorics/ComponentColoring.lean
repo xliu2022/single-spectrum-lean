@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.CycleComponents
-import SingleSpectrum.Hypergraph.Shadow
+module
+
+public import SingleSpectrum.Hypergraph.CycleComponents
+public import SingleSpectrum.Hypergraph.Shadow
 
 /-!
 # Monochromatic propagation through cycle components
@@ -13,6 +15,8 @@ This is the merging argument on pages 12--13 of Chen--Liu.  Universality of the
 cycle-component relation is an explicit combinatorial hypothesis.  The separate
 Lagrangian argument implying that hypothesis is not assumed to be proved here.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

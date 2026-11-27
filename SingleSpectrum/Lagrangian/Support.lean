@@ -3,14 +3,18 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.Basic
-import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+module
+
+public import SingleSpectrum.Lagrangian.Basic
+public import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 
 /-! # Minimal optimal supports
 
 The proof of two-coverage uses an explicit weight merge, with no differentiability
 or unproved optimization principle. This is the support lemma in Lemma 2.1.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

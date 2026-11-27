@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.IteratedComponentColoring
-import SingleSpectrum.Combinatorics.ColoringExtension
-import SingleSpectrum.Combinatorics.CycleColoring
-import SingleSpectrum.Hypergraph.ProductMaps
+module
+
+public import SingleSpectrum.Combinatorics.IteratedComponentColoring
+public import SingleSpectrum.Combinatorics.ColoringExtension
+public import SingleSpectrum.Combinatorics.CycleColoring
+public import SingleSpectrum.Hypergraph.ProductMaps
 
 /-!
 # Coordinate dependence for any positive number of factors
@@ -15,6 +17,8 @@ The combinatorial part of Proposition 5.4 is proved for actual categorical
 products.  Universality of the cycle components is an explicit hypothesis;
 no implication from a Lagrangian threshold is assumed implicitly.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

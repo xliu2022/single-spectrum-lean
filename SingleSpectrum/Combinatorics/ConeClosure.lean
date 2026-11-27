@@ -3,11 +3,13 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.ConeApex
-import SingleSpectrum.Combinatorics.ConeRestore
-import SingleSpectrum.Hypergraph.ProductMaps
-import SingleSpectrum.Lagrangian.ConeWeights
-import SingleSpectrum.Turan.LagrangianLowerBound
+module
+
+public import SingleSpectrum.Combinatorics.ConeApex
+public import SingleSpectrum.Combinatorics.ConeRestore
+public import SingleSpectrum.Hypergraph.ProductMaps
+public import SingleSpectrum.Lagrangian.ConeWeights
+public import SingleSpectrum.Turan.LagrangianLowerBound
 
 /-! # Excluding products of large-Lagrangian factors from admissible cones
 
@@ -16,6 +18,8 @@ Turán-density upper bound for `fourEdgeB` is an explicit parameter of the
 product-exclusion theorem. The project supplies it by the unconditional
 theorem `fourEdgeB_turanDensity_le` in `Turan.BFree`.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

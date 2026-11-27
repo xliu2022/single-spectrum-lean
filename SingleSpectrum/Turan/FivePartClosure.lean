@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Turan.FivePartSupremum
-import SingleSpectrum.Turan.ProductCriterion
-import SingleSpectrum.Analysis.FivePartRange
-import SingleSpectrum.Analysis.PaperAnalysis
+module
+
+public import SingleSpectrum.Turan.FivePartSupremum
+public import SingleSpectrum.Turan.ProductCriterion
+public import SingleSpectrum.Analysis.FivePartRange
+public import SingleSpectrum.Analysis.PaperAnalysis
 
 /-!
 # The five-part closure theorem
@@ -19,6 +21,8 @@ the C5 bound is supplied by `Certificate.C5.CertifiedDensity` in `Construction.M
 The finite-product criterion and continuity prove closure under the actual
 five-part operation.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

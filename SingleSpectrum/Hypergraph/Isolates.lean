@@ -3,13 +3,17 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Cone
+module
+
+public import SingleSpectrum.Hypergraph.Cone
 
 /-! # Adding isolated vertices and embedding cones
 
 The right summand is retained in the vertex type, and no base edge uses it.
 Its vertices nevertheless participate in the apex edges after taking a cone.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 open Finset

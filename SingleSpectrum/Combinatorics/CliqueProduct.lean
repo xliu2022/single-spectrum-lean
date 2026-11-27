@@ -3,14 +3,16 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.Rectangle
-import Mathlib.Algebra.Group.Fin.Basic
-import Mathlib.Data.Fin.Tuple.Basic
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Logic.Equiv.Fintype
+module
+
+public import SingleSpectrum.Combinatorics.Rectangle
+public import Mathlib.Algebra.Group.Fin.Basic
+public import Mathlib.Data.Fin.Tuple.Basic
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Logic.Equiv.Fintype
 
 /-!
 # Independent sets in products of complete graphs
@@ -23,6 +25,8 @@ The proof of the cardinal bound uses offsets in the cyclic group `Fin q`.
 At equality, every clique obtained from coordinatewise permutations is hit
 exactly once.  This provides a finite route to the rigidity assertion.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

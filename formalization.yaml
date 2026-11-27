@@ -1,0 +1,74 @@
+version: "v0.4"
+project:
+  name: "Intervals in the closure of the single-hypergraph Turán spectrum"
+  description: >-
+    For every integer r ≥ 3, the closure in the real line of the ordinary
+    Turán densities of individual finite r-uniform hypergraphs contains a
+    closed interval of positive length. Each forbidden hypergraph has at
+    least one edge. Its density is the limit of the maximum edge count of
+    an n-vertex hypergraph avoiding an injective copy, divided by n choose r.
+    This formalizes Theorem 1.1 of Chen and Liu.
+  authors: ["Xizhi Liu"]
+  responsible_maintainers: ["Xizhi Liu"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C65", "05C35"]
+
+sources:
+  - title: "Intervals in the closure of the single-hypergraph Turán spectrum"
+    authors: ["Wanfang Chen", "Xizhi Liu"]
+    type: manuscript
+    relationship: formalizes
+    location: "Authors' manuscript, version 61 (Turan-spectrum-v61.pdf), Theorem 1.1"
+    note: >-
+      The formalization proves Theorem 1.1. The proof guide maps its
+      ingredients to the numbered results of this version.
+
+status:
+  scope: >-
+    The recorded claim is Theorem 1.1 for all uniformities r ≥ 3.
+    The separate quantitative sequence in Theorem 1.4 and the independent
+    dimension, measure and order-embedding corollaries are outside its scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: other
+      models: ["OpenAI GPT"]
+      tool_setup: "Xizhi Liu reports using GPT in the original Lean development."
+    - method: agent
+      models: ["OpenAI GPT-6"]
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Codex migrated the module interfaces, wrote the independent Challenge
+        and its connection to the proof library, and prepared the verification
+        workflow and submission metadata.
+
+fidelity:
+  divergences: >-
+    The Challenge uses finite labelled vertex sets and injective edge-preserving
+    copies. Isolated vertices are included. The Solution identifies its extremal
+    edge count with the library's count and applies the proved convergence of
+    normalized counts. The sparse-base construction uses triangle removal and
+    repair. The main chain uses the cone Lagrangian sequence and proves the
+    needed five-cycle bound through an exact six-vertex certificate.
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    Codex checked the uniformity range, closure, interval length, extremal
+    normalization and copy convention against the project's account of
+    Theorem 1.1. No independent human review of the Lean proof is documented.
+
+alignment:
+  namespace: "SingleSpectrum"
+  statements:
+    - source: "Chen and Liu, Theorem 1.1"
+      lean: "SingleSpectrum.interval_in_closure_of_single_turan_densities"
+      module: "Solution"
+      status: "proved"
+      note: "The proof uses SingleSpectrum.paper_main and the ordinary-density limit theorem."

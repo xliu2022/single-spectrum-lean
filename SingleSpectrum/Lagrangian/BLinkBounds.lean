@@ -3,11 +3,15 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.BNeighborhoods
-import SingleSpectrum.Lagrangian.WeightedMantel
-import SingleSpectrum.Lagrangian.Stationarity
+module
+
+public import SingleSpectrum.Combinatorics.BNeighborhoods
+public import SingleSpectrum.Lagrangian.WeightedMantel
+public import SingleSpectrum.Lagrangian.Stationarity
 
 /-! # Exact weighted link counts for the four-edge `B` argument -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

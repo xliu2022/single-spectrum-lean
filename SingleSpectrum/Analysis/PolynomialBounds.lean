@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.FixedPoint
-import Mathlib.Topology.Order.Compact
+module
+
+public import SingleSpectrum.Analysis.FixedPoint
+public import Mathlib.Topology.Order.Compact
 
 /-!
 # The one-variable five-part polynomial
@@ -13,6 +15,8 @@ This file contains the real-analysis portion of Lemmas 6.2 and 6.3.  It makes
 no assertion that the reduced maximum equals the hypergraph construction;
 that is the separate combinatorial optimization statement of Lemma 6.1.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

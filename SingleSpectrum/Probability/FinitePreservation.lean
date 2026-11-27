@@ -3,9 +3,13 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Probability.FiniteHistory
+module
+
+public import SingleSpectrum.Probability.FiniteHistory
 
 /-! # Marginals of preserved finite-history observables -/
+
+@[expose] public section
 
 namespace SingleSpectrum.FiniteChain
 

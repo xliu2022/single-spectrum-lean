@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.ScoreExpectation
-import SingleSpectrum.Turan.FlagCertificate
+module
+
+public import SingleSpectrum.Certificate.C5.ScoreExpectation
+public import SingleSpectrum.Turan.FlagCertificate
 
 /-! # From the finite C5 certificate to the ordinary density bound
 
@@ -13,6 +15,8 @@ Its sole finite premise is the pointwise `CertifiedBound` statement on
 ordinary C5-free hypergraphs with six vertices. The independent-sampling
 and ordinary-density arguments are fully supplied by the preceding modules.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.C5Certificate
 open RGraph

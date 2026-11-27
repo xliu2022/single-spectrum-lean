@@ -1,3 +1,5 @@
+module
+
 import SingleSpectrum.Turan.ReinforcedProduct
 
 #print axioms SingleSpectrum.GridLegalColoring.constant_of_cross_collision

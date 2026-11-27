@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.ComponentColoring
-import SingleSpectrum.Combinatorics.ColoringExtension
-import SingleSpectrum.Combinatorics.CycleColoring
-import SingleSpectrum.Hypergraph.ProductMaps
+module
+
+public import SingleSpectrum.Combinatorics.ComponentColoring
+public import SingleSpectrum.Combinatorics.ColoringExtension
+public import SingleSpectrum.Combinatorics.CycleColoring
+public import SingleSpectrum.Hypergraph.ProductMaps
 
 /-!
 # Two-factor coordinate dependence
@@ -15,6 +17,8 @@ This is the binary combinatorial instance of Proposition 5.4, with universality
 of the cycle components stated explicitly.  It combines the proved cycle
 classification, column extension, and component merging arguments.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

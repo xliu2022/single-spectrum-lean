@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Turan.ReinforcedProduct
-import SingleSpectrum.Turan.ReinforcedSupremum
-import SingleSpectrum.Turan.ProductCriterion
-import SingleSpectrum.Analysis.TransferClosure
+module
+
+public import SingleSpectrum.Turan.ReinforcedProduct
+public import SingleSpectrum.Turan.ReinforcedSupremum
+public import SingleSpectrum.Turan.ProductCriterion
+public import SingleSpectrum.Analysis.TransferClosure
 
 /-! # Higher-uniformity transfer on the actual single-hypergraph spectrum
 
@@ -17,6 +19,8 @@ supplied by `densityLagrangianBridge` in `Turan.DensityBridge`. Continuity
 then transfers every closure point below the crossing threshold, as in
 Theorem 7.1.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

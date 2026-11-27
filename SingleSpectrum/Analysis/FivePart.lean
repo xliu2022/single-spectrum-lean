@@ -3,13 +3,17 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.Simplex
+module
+
+public import SingleSpectrum.Analysis.Simplex
 
 /-! # The five-part variational operation
 
 The third elementary symmetric polynomial is written as its ten monomials.
 This is exactly the contribution of all triples meeting three distinct parts.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

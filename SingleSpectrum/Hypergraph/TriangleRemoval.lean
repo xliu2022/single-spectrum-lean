@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.TrianglePacking
+module
+
+public import SingleSpectrum.Hypergraph.TrianglePacking
 
 /-! # Actual triangle removal and its one-step invariants
 
@@ -12,6 +14,8 @@ triangles form a three-uniform hypergraph, and removing a triangle deletes
 its three pairs. Common-neighbor counts are tracked for every distinct
 vertex pair, including pairs which are not residual edges.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

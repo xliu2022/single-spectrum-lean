@@ -3,14 +3,18 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Basic
-import Mathlib.Data.Fintype.Option
+module
+
+public import SingleSpectrum.Hypergraph.Basic
+public import Mathlib.Data.Fintype.Option
 
 /-! # Cones over finite three-uniform hypergraphs
 
 `none` is the new apex and `some v` retains each original vertex, including
 isolated vertices. All pairs of base vertices are joined to the apex.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 open Finset

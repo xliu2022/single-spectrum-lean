@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.FiniteCollision
-import SingleSpectrum.Hypergraph.Blowup
-import SingleSpectrum.Turan.Basic
+module
+
+public import SingleSpectrum.Analysis.FiniteCollision
+public import SingleSpectrum.Hypergraph.Blowup
+public import SingleSpectrum.Turan.Basic
 
 /-! # Homomorphism densities and finite supersaturation
 
@@ -14,6 +16,8 @@ copy of every fixed hypergraph mapping into the relation's source. The finite
 box lower bound and the collision union bound therefore give a quantitative
 upper bound on homomorphism densities in an ordinary forbidden-copy-free host.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 open scoped BigOperators

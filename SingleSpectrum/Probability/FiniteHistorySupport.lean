@@ -3,9 +3,13 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Probability.FinitePreservation
+module
+
+public import SingleSpectrum.Probability.FinitePreservation
 
 /-! # Positive-weight histories consist of actual possible transitions -/
+
+@[expose] public section
 
 namespace SingleSpectrum.FiniteLaw
 

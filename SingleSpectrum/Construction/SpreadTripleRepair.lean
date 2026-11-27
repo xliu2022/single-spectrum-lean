@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.SpreadTriple
-import SingleSpectrum.Construction.MediumSparsity
+module
+
+public import SingleSpectrum.Construction.SpreadTriple
+public import SingleSpectrum.Construction.MediumSparsity
 
 /-!
 # Repairing two independent spread partial triple systems
@@ -13,6 +15,8 @@ Only codegree one and a lower edge-count bound for each sample are used.
 The construction is the actual union followed by the recorded deletions.
 The first-moment and geometric union bounds select a suitable outcome.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

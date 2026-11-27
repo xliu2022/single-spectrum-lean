@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.CycleColoring
+module
+
+public import SingleSpectrum.Combinatorics.CycleColoring
 
 /-!
 # Substitution inside the classes of a legal partition
@@ -13,6 +15,8 @@ inside of every class by a complete blow-up of `T`.  The resulting vertices
 are pairs `(v,w)`.  This realizes the substitution argument in Lemma 5.3
 without first concentrating each class mass at a chosen representative.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

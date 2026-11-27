@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.JFree
+module
+
+public import SingleSpectrum.Lagrangian.JFree
 
 /-!
 # Weighted bounds for the link and deletion at a single root
@@ -11,6 +13,8 @@ import SingleSpectrum.Lagrangian.JFree
 The four-position certificate and finite sampling argument give the joint
 bound for the link graph and the root-deleted 3-graph in Lemma 3.2.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

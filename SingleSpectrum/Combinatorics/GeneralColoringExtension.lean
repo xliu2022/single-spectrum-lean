@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Shadow
-import Mathlib.GroupTheory.Perm.Finite
-import Mathlib.Data.Fin.VecNotation
+module
+
+public import SingleSpectrum.Hypergraph.Shadow
+public import Mathlib.GroupTheory.Perm.Finite
+public import Mathlib.Data.Fin.VecNotation
 
 /-!
 # Grid propagation and coloring extension in uniformity at least four
@@ -14,6 +16,8 @@ This proves the grid observation and Lemma 7.4.  The color type is arbitrary;
 the hypothesis that one column uses every color is stated as surjectivity.
 No Lagrangian or unproved color-count inequality is needed here.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

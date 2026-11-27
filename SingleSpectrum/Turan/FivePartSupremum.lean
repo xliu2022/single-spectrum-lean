@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Turan.FivePartProduct
-import SingleSpectrum.Turan.HomAvoidingApproximation
+module
+
+public import SingleSpectrum.Turan.FivePartProduct
+public import SingleSpectrum.Turan.HomAvoidingApproximation
 
 /-!
 # Exact Lagrangian supremum of the five-part avoidance class
@@ -13,6 +15,8 @@ The upper bound uses the proved no-homomorphism density bound.  The reverse
 bound explicitly assumes the density--Lagrangian identity for the five input
 forbidden graphs, and realizes approximations by the actual substitution.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

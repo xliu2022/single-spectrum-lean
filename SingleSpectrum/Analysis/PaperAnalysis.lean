@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.IntervalFromSequence
-import SingleSpectrum.Analysis.FivePartReduction
-import SingleSpectrum.Analysis.Sequence
+module
+
+public import SingleSpectrum.Analysis.IntervalFromSequence
+public import SingleSpectrum.Analysis.FivePartReduction
+public import SingleSpectrum.Analysis.Sequence
 
 /-! # The analytic conclusion for the actual five-part operation
 
@@ -13,6 +15,8 @@ The hypotheses in this file are explicit interfaces to the combinatorial
 construction.  In particular, no assertion that a Turán spectrum satisfies
 those hypotheses is made or postulated here.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 open Set Filter

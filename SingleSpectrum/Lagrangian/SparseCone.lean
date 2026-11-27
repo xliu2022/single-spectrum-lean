@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.SparseConeBounds
-import SingleSpectrum.Lagrangian.Cone
-import SingleSpectrum.Lagrangian.SparseConeDefect
+module
+
+public import SingleSpectrum.Analysis.SparseConeBounds
+public import SingleSpectrum.Lagrangian.Cone
+public import SingleSpectrum.Lagrangian.SparseConeDefect
 
 /-! # Passing from the core inequality to the actual cone
 
@@ -13,6 +15,8 @@ An arbitrary cone weighting is normalized on its base. Homogeneity of the
 base polynomial and the exact square-mass identity reduce the cone bound to
 the scalar apex optimization. Zero total base mass is handled separately.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

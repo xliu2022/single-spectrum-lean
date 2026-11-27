@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.BWitnessBounds
-import SingleSpectrum.Lagrangian.Restriction
+module
+
+public import SingleSpectrum.Lagrangian.BWitnessBounds
+public import SingleSpectrum.Lagrangian.Restriction
 
 /-! # The four-ninths Lagrangian bound for `B`-free triple systems
 
@@ -12,6 +14,8 @@ An optimum is restricted to its positive support, making all weighted link
 values exactly equal by stationarity. The weighted witness contradiction
 then proves the upper bound without supersaturation or an external theorem.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

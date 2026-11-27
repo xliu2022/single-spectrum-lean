@@ -3,15 +3,19 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Product
-import Mathlib.Basic.Real.Basic
-import Mathlib.Data.Nat.Choose.Basic
+module
+
+public import SingleSpectrum.Hypergraph.Product
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Data.Nat.Choose.Basic
 
 /-! # The finite product `W_{N,r}(d)`
 
 This is the actual product of all labeled `N`-vertex graphs whose normalized
 edge count exceeds the parameter. No size bound or universal property is assumed.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

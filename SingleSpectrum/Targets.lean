@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Turan.Spectrum
-import SingleSpectrum.Analysis.PaperAnalysis
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import SingleSpectrum.Turan.Spectrum
+public import SingleSpectrum.Analysis.PaperAnalysis
+public import Mathlib.Topology.Order.IntermediateValue
 
 /-! # Exact targets and the proved analytic reduction
 
@@ -15,6 +17,8 @@ the analytic reduction from a cone sequence and five-part closure, and gives
 the logical assembly across uniformities. The concrete constructions are
 connected to these interfaces in `Construction.Main`.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 open Set Filter

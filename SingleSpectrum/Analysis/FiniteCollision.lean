@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.FiniteBox
-import Mathlib.Logic.Equiv.Prod
-import Mathlib.Tactic.Ring
+module
+
+public import SingleSpectrum.Analysis.FiniteBox
+public import Mathlib.Logic.Equiv.Prod
+public import Mathlib.Tactic.Ring
 
 /-! # Collision bounds for finite independent samples
 
@@ -13,6 +15,8 @@ The union bound is taken over ordered pairs of sample positions. Its loose
 quadratic constant is sufficient to turn the complete-box density bound into
 an injective finite configuration in sufficiently large hosts.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 open scoped BigOperators

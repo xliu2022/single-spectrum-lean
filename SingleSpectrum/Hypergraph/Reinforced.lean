@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.TemplateSubstitution
-import Mathlib.Data.Fin.Tuple.Basic
-import Mathlib.Data.Fintype.Sum
+module
+
+public import SingleSpectrum.Hypergraph.TemplateSubstitution
+public import Mathlib.Data.Fin.Tuple.Basic
+public import Mathlib.Data.Fintype.Sum
 
 /-! # A complete crossing construction with one reinforced part
 
@@ -13,6 +15,8 @@ The first part contains `H`; each other part contains one new vertex. All
 edges meeting distinct parts are added. This is the actual construction in
 equation (7.5), for arbitrary uniformity.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

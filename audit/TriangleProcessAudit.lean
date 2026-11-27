@@ -1,3 +1,5 @@
+module
+
 import SingleSpectrum.Construction.PartialSpreadExistence
 
 #print axioms SingleSpectrum.FiniteLaw.expect_exp_centered_le_of_rare_on_support

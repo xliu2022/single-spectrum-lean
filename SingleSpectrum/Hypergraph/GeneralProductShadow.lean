@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.GeneralColoringExtension
+module
+
+public import SingleSpectrum.Combinatorics.GeneralColoringExtension
 
 /-! # Shadow diameter of products in arbitrary uniformity
 
@@ -11,6 +13,8 @@ For `r ≥ 3`, a nonempty product of two-covered factors with edges has shadow
 diameter at most two. Edges are matched by bijections fixing two specified
 vertices, so the conclusion concerns the actual categorical product.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

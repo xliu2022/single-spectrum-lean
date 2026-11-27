@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.Suspension
-import SingleSpectrum.Lagrangian.Stationarity
+module
+
+public import SingleSpectrum.Lagrangian.Suspension
+public import SingleSpectrum.Lagrangian.Stationarity
 
 /-! # Continuity and strict increase of the higher-uniformity transfer map
 
@@ -12,6 +14,8 @@ The symmetric crossing polynomial is the actual polynomial of a complete
 uniform hypergraph. A largest coordinate can be moved to the reinforced part
 at an optimum; this proves the two quantitative bounds in equation (7.7).
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 open Finset Set

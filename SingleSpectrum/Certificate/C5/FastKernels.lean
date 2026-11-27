@@ -3,13 +3,18 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.RawScore
+module
+
+public import SingleSpectrum.Certificate.C5.RawScore
 
 /-! # Equivalent fast access to the certified flag kernels
 
 The original kernels retain their semantic definitions. These lookup
 specializations are proved equal to them before use in finite arithmetic.
 -/
+
+@[expose] public section
+
 set_option maxRecDepth 16384
 set_option maxHeartbeats 0
 

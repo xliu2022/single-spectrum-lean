@@ -3,15 +3,19 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Basic
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.Prod
+module
+
+public import SingleSpectrum.Hypergraph.Basic
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Prod
 
 /-! # Categorical products of uniform hypergraphs
 
 All product homomorphism theorems require a nonempty index type. This is the case
 needed by the paper, whose products have at least one factor.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

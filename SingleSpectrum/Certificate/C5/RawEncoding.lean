@@ -3,13 +3,17 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.RawBits
-import Mathlib.Data.Finset.Image
-import Mathlib.Data.Fintype.Basic
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.Ring.Int.Defs
+module
+
+public import SingleSpectrum.Certificate.C5.RawBits
+public import Mathlib.Data.Finset.Image
+public import Mathlib.Data.Fintype.Basic
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Ring.Int.Defs
 
 /-! # Computational six-vertex encodings, independent of hypergraph analysis -/
+
+@[expose] public section
 
 namespace SingleSpectrum.C5Certificate
 open scoped BigOperators

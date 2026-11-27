@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.SuspensionRemoval
-import SingleSpectrum.Hypergraph.ProductAssociativity
-import SingleSpectrum.Turan.Classes
+module
+
+public import SingleSpectrum.Combinatorics.SuspensionRemoval
+public import SingleSpectrum.Hypergraph.ProductAssociativity
+public import SingleSpectrum.Turan.Classes
 
 /-! # The suspension avoidance class
 
@@ -14,6 +16,8 @@ to suspensions of finite triple systems avoiding `F` as a homomorphism. The
 factor-removal property is unconditional; the exact supremum assumes only
 the density--Lagrangian identity for the one specified forbidden graph.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

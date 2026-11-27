@@ -3,17 +3,21 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.RepresentativeBounds
-import SingleSpectrum.Certificate.C5.RootCheck
-import SingleSpectrum.Certificate.C5.ExtensionChecks
-import SingleSpectrum.Certificate.C5.Coverage
-import SingleSpectrum.Certificate.C5.DensityFromCertificate
+module
+
+public import SingleSpectrum.Certificate.C5.RepresentativeBounds
+public import SingleSpectrum.Certificate.C5.RootCheck
+public import SingleSpectrum.Certificate.C5.ExtensionChecks
+public import SingleSpectrum.Certificate.C5.Coverage
+public import SingleSpectrum.Certificate.C5.DensityFromCertificate
 
 /-! # The C5 density bound supplied by the exact finite certificate
 
 This file can be checked only after every explicit finite verification
 obligation and every semantic sampling lemma has been checked.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.C5Certificate
 open RGraph

@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Basic
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Data.Nat.Choose.Cast
-import Mathlib.Basic.Real.Basic
+module
+
+public import SingleSpectrum.Hypergraph.Basic
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Data.Nat.Choose.Cast
+public import Mathlib.Basic.Real.Basic
 
 /-! # Sparse triple systems
 
@@ -14,6 +16,8 @@ Sparsity means that every set of at least two vertices spans at most its
 cardinality minus two edges. Codegree counts edges containing a fixed pair.
 Both conditions are inherited by subgraphs and by restriction of the vertex type.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

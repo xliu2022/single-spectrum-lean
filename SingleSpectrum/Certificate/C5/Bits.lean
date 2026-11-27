@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.SmallConfigurations
-import SingleSpectrum.Certificate.C5.RawBits
+module
+
+public import SingleSpectrum.Hypergraph.SmallConfigurations
+public import SingleSpectrum.Certificate.C5.RawBits
 
 /-! # Bit-vector representations used by the finite C5 certificate
 
@@ -12,6 +14,8 @@ All conversions below are proved inverses. The numerical search does not
 participate in the trust boundary: subsequent certificate checks are integer
 equalities and inequalities checked by the Lean kernel.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.C5Certificate
 

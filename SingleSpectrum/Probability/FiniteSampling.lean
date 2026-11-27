@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Probability.FiniteChain
-import Mathlib.Algebra.BigOperators.Field
+module
+
+public import SingleSpectrum.Probability.FiniteChain
+public import Mathlib.Algebra.BigOperators.Field
 
 /-!
 # Finite uniform sampling, pushforward, and conditioning
@@ -13,6 +15,8 @@ All laws are constructed from their weights. In particular, conditioning
 uses the actual positive weight of a finite event and removes outcomes
 outside that event from the sample type.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.FiniteLaw
 

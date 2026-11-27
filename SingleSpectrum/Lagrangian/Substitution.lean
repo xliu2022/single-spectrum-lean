@@ -3,11 +3,15 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Substitution
-import SingleSpectrum.Lagrangian.Sampling
-import SingleSpectrum.Analysis.FivePart
+module
+
+public import SingleSpectrum.Hypergraph.Substitution
+public import SingleSpectrum.Lagrangian.Sampling
+public import SingleSpectrum.Analysis.FivePart
 
 /-! # Exact Lagrangian of the actual five-part construction -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

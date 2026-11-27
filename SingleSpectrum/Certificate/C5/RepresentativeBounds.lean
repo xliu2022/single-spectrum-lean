@@ -3,35 +3,39 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.BoundLast
-import SingleSpectrum.Certificate.C5.BoundCheck0
-import SingleSpectrum.Certificate.C5.BoundCheck1
-import SingleSpectrum.Certificate.C5.BoundCheck2
-import SingleSpectrum.Certificate.C5.BoundCheck3
-import SingleSpectrum.Certificate.C5.BoundCheck4
-import SingleSpectrum.Certificate.C5.BoundCheck5
-import SingleSpectrum.Certificate.C5.BoundCheck6
-import SingleSpectrum.Certificate.C5.BoundCheck7
-import SingleSpectrum.Certificate.C5.BoundCheck8
-import SingleSpectrum.Certificate.C5.BoundCheck9
-import SingleSpectrum.Certificate.C5.BoundCheck10
-import SingleSpectrum.Certificate.C5.BoundCheck11
-import SingleSpectrum.Certificate.C5.BoundCheck12
-import SingleSpectrum.Certificate.C5.BoundCheck13
-import SingleSpectrum.Certificate.C5.BoundCheck14
-import SingleSpectrum.Certificate.C5.BoundCheck15
-import SingleSpectrum.Certificate.C5.BoundCheck16
-import SingleSpectrum.Certificate.C5.BoundCheck17
-import SingleSpectrum.Certificate.C5.BoundCheck18
-import SingleSpectrum.Certificate.C5.BoundCheck19
-import SingleSpectrum.Certificate.C5.BoundCheck20
-import SingleSpectrum.Certificate.C5.BoundCheck21
-import SingleSpectrum.Certificate.C5.BoundCheck22
-import SingleSpectrum.Certificate.C5.BoundCheck23
-import SingleSpectrum.Certificate.C5.BoundCheck24
-import SingleSpectrum.Certificate.C5.BoundCheck25
-import SingleSpectrum.Certificate.C5.BoundCheck26
-import Lean.Elab.Tactic.Omega
+module
+
+public import SingleSpectrum.Certificate.C5.BoundLast
+public import SingleSpectrum.Certificate.C5.BoundCheck0
+public import SingleSpectrum.Certificate.C5.BoundCheck1
+public import SingleSpectrum.Certificate.C5.BoundCheck2
+public import SingleSpectrum.Certificate.C5.BoundCheck3
+public import SingleSpectrum.Certificate.C5.BoundCheck4
+public import SingleSpectrum.Certificate.C5.BoundCheck5
+public import SingleSpectrum.Certificate.C5.BoundCheck6
+public import SingleSpectrum.Certificate.C5.BoundCheck7
+public import SingleSpectrum.Certificate.C5.BoundCheck8
+public import SingleSpectrum.Certificate.C5.BoundCheck9
+public import SingleSpectrum.Certificate.C5.BoundCheck10
+public import SingleSpectrum.Certificate.C5.BoundCheck11
+public import SingleSpectrum.Certificate.C5.BoundCheck12
+public import SingleSpectrum.Certificate.C5.BoundCheck13
+public import SingleSpectrum.Certificate.C5.BoundCheck14
+public import SingleSpectrum.Certificate.C5.BoundCheck15
+public import SingleSpectrum.Certificate.C5.BoundCheck16
+public import SingleSpectrum.Certificate.C5.BoundCheck17
+public import SingleSpectrum.Certificate.C5.BoundCheck18
+public import SingleSpectrum.Certificate.C5.BoundCheck19
+public import SingleSpectrum.Certificate.C5.BoundCheck20
+public import SingleSpectrum.Certificate.C5.BoundCheck21
+public import SingleSpectrum.Certificate.C5.BoundCheck22
+public import SingleSpectrum.Certificate.C5.BoundCheck23
+public import SingleSpectrum.Certificate.C5.BoundCheck24
+public import SingleSpectrum.Certificate.C5.BoundCheck25
+public import SingleSpectrum.Certificate.C5.BoundCheck26
+public import Lean.Elab.Tactic.Omega
+
+@[expose] public section
 
 namespace SingleSpectrum.C5Certificate
 

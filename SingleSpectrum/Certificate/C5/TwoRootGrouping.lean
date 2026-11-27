@@ -3,18 +3,23 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.TwoRootGroupingData
-import SingleSpectrum.Certificate.C5.PermutationEdgeMapData
-import SingleSpectrum.Certificate.C5.FiniteChunking
-import SingleSpectrum.Certificate.C5.RawBits
-import Mathlib.Logic.Equiv.Defs
-import Mathlib.Data.Fintype.Fin
+module
+
+public import SingleSpectrum.Certificate.C5.TwoRootGroupingData
+public import SingleSpectrum.Certificate.C5.PermutationEdgeMapData
+public import SingleSpectrum.Certificate.C5.FiniteChunking
+public import SingleSpectrum.Certificate.C5.RawBits
+public import Mathlib.Logic.Equiv.Defs
+public import Mathlib.Data.Fintype.Fin
 
 /-! # Checked bijection and exact edge-index transport
 
 No test in this file quantifies over graph bitvectors.  The two inverse checks
 have 720 inputs each; the role transport has 720 times eight inputs.
 -/
+
+@[expose] public section
+
 set_option maxRecDepth 32768
 set_option maxHeartbeats 0
 

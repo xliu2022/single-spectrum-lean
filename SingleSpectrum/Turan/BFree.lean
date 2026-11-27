@@ -3,10 +3,14 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.BFree
-import SingleSpectrum.Turan.LagrangianLowerBound
+module
+
+public import SingleSpectrum.Lagrangian.BFree
+public import SingleSpectrum.Turan.LagrangianLowerBound
 
 /-! # The ordinary Turán upper bound for the four-edge graph `B` -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

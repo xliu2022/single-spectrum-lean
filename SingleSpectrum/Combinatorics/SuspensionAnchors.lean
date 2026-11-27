@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.EdgeMatching
-import SingleSpectrum.Combinatorics.Rectangle
-import SingleSpectrum.Lagrangian.StarBound
+module
+
+public import SingleSpectrum.Combinatorics.EdgeMatching
+public import SingleSpectrum.Combinatorics.Rectangle
+public import SingleSpectrum.Lagrangian.StarBound
 
 /-! # Anchor columns in homomorphisms to suspensions
 
@@ -13,6 +15,8 @@ Rectangular rigidity is applied on one edge of the second factor at a time.
 This proves anchor constancy at every nonisolated second-factor vertex without
 requiring connected components or deleting isolated vertices first.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

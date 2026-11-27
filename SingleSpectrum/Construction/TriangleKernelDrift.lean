@@ -3,9 +3,13 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.TriangleKernel
+module
+
+public import SingleSpectrum.Construction.TriangleKernel
 
 /-! # Conditional drift of the actual uniform triangle choice -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

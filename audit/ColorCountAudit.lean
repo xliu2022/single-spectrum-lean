@@ -1,3 +1,5 @@
+module
+
 import SingleSpectrum.Lagrangian.LegalColorCount
 import SingleSpectrum.Hypergraph.GeneralProductShadow
 

@@ -1,3 +1,5 @@
+module
+
 import SingleSpectrum.Analysis.TriangleProcessParameters
 
 #check SingleSpectrum.triangleRemovalSteps_cast_lower

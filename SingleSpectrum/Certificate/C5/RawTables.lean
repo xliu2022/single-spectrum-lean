@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import Init
+module
+
+public import Init
 
 /-! # Pure lookup data for the C5 certificate
 
@@ -11,6 +13,8 @@ These definitions use only Lean's core natural numbers, integers, finite
 indices and arrays. Data modules can therefore elaborate and export their
 tables before importing the finite-sum or real-analysis proof layers.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.C5Certificate
 

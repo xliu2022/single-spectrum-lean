@@ -3,12 +3,17 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.PermutationEdgeMaps
-import SingleSpectrum.Certificate.C5.RawScore
-import SingleSpectrum.Certificate.C5.FastKernels
-import SingleSpectrum.Certificate.C5.FastSelectBits
+module
+
+public import SingleSpectrum.Certificate.C5.PermutationEdgeMaps
+public import SingleSpectrum.Certificate.C5.RawScore
+public import SingleSpectrum.Certificate.C5.FastKernels
+public import SingleSpectrum.Certificate.C5.FastSelectBits
 
 /-! # A proved computational specialization of the integer score -/
+
+@[expose] public section
+
 namespace SingleSpectrum.C5Certificate
 open scoped BigOperators
 local instance fastScorePermFintype : Fintype (Equiv.Perm (Fin 6)) := fintypePerm

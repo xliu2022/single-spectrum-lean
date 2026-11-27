@@ -1,7 +1,9 @@
-import Mathlib.Topology.Instances.Real.Lemmas
-import Mathlib.Topology.Order.IntermediateValue
-import Mathlib.Topology.Order.MonotoneConvergence
-import SingleSpectrum.CommonTactics
+module
+
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import Mathlib.Topology.Order.IntermediateValue
+public import Mathlib.Topology.Order.MonotoneConvergence
+public import SingleSpectrum.CommonTactics
 
 /-!
 # Filling an interval by invariant contractions
@@ -13,6 +15,8 @@ covering, and contraction hypotheses are explicit.
 
 Author and maintainer: Xizhi Liu.
 -/
+
+@[expose] public section
 
 open Set Filter
 open scoped Topology

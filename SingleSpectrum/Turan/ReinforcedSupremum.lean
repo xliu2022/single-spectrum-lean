@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Turan.ReinforcedClass
-import SingleSpectrum.Lagrangian.Reinforced
-import SingleSpectrum.Turan.HomAvoidingApproximation
+module
+
+public import SingleSpectrum.Turan.ReinforcedClass
+public import SingleSpectrum.Lagrangian.Reinforced
+public import SingleSpectrum.Turan.HomAvoidingApproximation
 
 /-! # Exact Lagrangian supremum of the higher-uniformity class
 
@@ -13,6 +15,8 @@ The upper bound comes from a genuine partition of the edge polynomial.
 For the lower bound, homomorphism-free triple systems approaching the
 specified density are suspended and inserted in the reinforced part.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Turan.Classes
-import SingleSpectrum.Turan.Spectrum
-import SingleSpectrum.Lagrangian.DenseProduct
+module
+
+public import SingleSpectrum.Turan.Classes
+public import SingleSpectrum.Turan.Spectrum
+public import SingleSpectrum.Lagrangian.DenseProduct
 
 /-! # The finite-product approximation criterion
 
@@ -15,6 +17,8 @@ parameter so the class arguments are independent of its proof. Its
 unconditional implementation is `densityLagrangianBridge` in
 `Turan.DensityBridge`.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 open Set Filter RGraph

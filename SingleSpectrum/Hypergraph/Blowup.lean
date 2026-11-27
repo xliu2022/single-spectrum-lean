@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Basic
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fin.Embedding
+module
+
+public import SingleSpectrum.Hypergraph.Basic
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fin.Embedding
 
 /-! # Actual finite blow-ups
 
@@ -14,6 +16,8 @@ homomorphism lifts to an injective copy in a sufficiently large blow-up of
 its target. These are finite combinatorial constructions, independent of
 any assertion of asymptotic blow-up invariance.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

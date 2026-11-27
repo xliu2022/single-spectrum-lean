@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.SymmetricTupleWeights
-import SingleSpectrum.Lagrangian.TemplateSubstitution
-import SingleSpectrum.Lagrangian.Restriction
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+
+public import SingleSpectrum.Analysis.SymmetricTupleWeights
+public import SingleSpectrum.Lagrangian.TemplateSubstitution
+public import SingleSpectrum.Lagrangian.Restriction
+public import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! # Legal color counts on a full-support optimum
 
@@ -16,6 +18,8 @@ masses is strictly below one for a nonconstant coloring, which already gives
 the required strict inequality. The final corollary applies this strengthened
 statement to the actual positive support of a minimal optimum.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 open scoped BigOperators

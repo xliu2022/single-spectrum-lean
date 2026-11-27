@@ -1,3 +1,5 @@
+module
+
 import SingleSpectrum.Probability.SequentialSpread
 import SingleSpectrum.Analysis.DiscreteTracking
 

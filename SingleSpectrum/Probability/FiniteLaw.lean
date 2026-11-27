@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import Mathlib.Basic.Real.Basic
-import SingleSpectrum.CommonTactics
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import Mathlib.Basic.Real.Basic
+public import SingleSpectrum.CommonTactics
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Data.Fintype.BigOperators
 
 /-!
 # Elementary probability on a finite sample space
@@ -15,6 +17,8 @@ All probabilities here are finite sums of nonnegative real weights whose
 sum is one. No measure-theoretic probability or independence axioms are
 used: independent sampling is the explicit product of two weight vectors.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

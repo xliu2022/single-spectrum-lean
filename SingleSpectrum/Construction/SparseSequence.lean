@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.ConeWeights
-import SingleSpectrum.Analysis.Sequence
+module
+
+public import SingleSpectrum.Lagrangian.ConeWeights
+public import SingleSpectrum.Analysis.Sequence
 
 /-! # Constructing the cone sequence from the sparse-base existence input
 
@@ -15,6 +17,8 @@ parameter by finite triangle removal and repair. The selection of actual
 finite subgraphs, cubic error, convergence, eventual decrease, and spacing
 are proved here.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 open Finset Filter RGraph

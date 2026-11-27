@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.CrossingDensity
+module
+
+public import SingleSpectrum.Analysis.CrossingDensity
 
 /-! # The strict nonconstant-color threshold
 
@@ -12,6 +14,8 @@ tuples on `ℓ` labels is smaller than the rainbow density on `ℓ + 1` labels.
 The proof isolates the factor with index one in the descending-factorial
 product. This supplies the strict scalar inequality used in Lemma 7.3.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 open Finset

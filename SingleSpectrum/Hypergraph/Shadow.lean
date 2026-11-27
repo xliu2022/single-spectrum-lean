@@ -3,10 +3,14 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.LegalColoring
-import Mathlib.Logic.Relation
+module
+
+public import SingleSpectrum.Hypergraph.LegalColoring
+public import Mathlib.Logic.Relation
 
 /-! # Shadow adjacency and paths -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

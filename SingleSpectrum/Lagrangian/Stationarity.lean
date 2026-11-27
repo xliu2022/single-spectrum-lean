@@ -3,9 +3,11 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Lagrangian.Support
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Calculus.LocalExtr.Basic
+module
+
+public import SingleSpectrum.Lagrangian.Support
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.LocalExtr.Basic
 
 /-! # Stationarity at positive coordinates of an optimal weighting
 
@@ -13,6 +15,8 @@ The proof differentiates a real transfer of mass between two positive
 coordinates and applies Fermat's theorem at an interior local maximum.
 It applies to every optimal weighting, not just one of minimal support.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 open Finset Set Filter

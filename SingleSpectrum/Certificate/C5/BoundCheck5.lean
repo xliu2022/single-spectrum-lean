@@ -3,9 +3,13 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.GroupedScore
-import SingleSpectrum.Certificate.C5.Representatives
-import Mathlib.Tactic.FinCases
+module
+
+public import SingleSpectrum.Certificate.C5.GroupedScore
+public import SingleSpectrum.Certificate.C5.Representatives
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 set_option maxRecDepth 32768
 set_option maxHeartbeats 0

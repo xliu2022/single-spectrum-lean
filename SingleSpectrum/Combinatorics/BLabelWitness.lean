@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Combinatorics.BNeighborhoods
-import Mathlib.Data.Finset.Sum
+module
+
+public import SingleSpectrum.Combinatorics.BNeighborhoods
+public import Mathlib.Data.Finset.Sum
 
 /-! # Labeled witnesses for the weighted four-edge `B` proof
 
@@ -12,6 +14,8 @@ Labels may have the same vertex image. This is the homomorphism version of
 the families `F_t`, and removes all finite-size collision errors. We record
 only the property that every `t+2` labels have an edge in their image.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

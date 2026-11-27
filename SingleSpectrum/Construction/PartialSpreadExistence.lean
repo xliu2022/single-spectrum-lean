@@ -3,10 +3,12 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Construction.TriangleHistorySuccess
-import SingleSpectrum.Construction.TriangleHistorySpread
-import SingleSpectrum.Construction.PartialSpreadFromSelection
-import SingleSpectrum.Construction.PartialSpreadRepair
+module
+
+public import SingleSpectrum.Construction.TriangleHistorySuccess
+public import SingleSpectrum.Construction.TriangleHistorySpread
+public import SingleSpectrum.Construction.PartialSpreadFromSelection
+public import SingleSpectrum.Construction.PartialSpreadRepair
 
 /-!
 # Dense partial spread systems and the sparse base
@@ -17,6 +19,8 @@ the weak spread input. Conditioning on success costs only a factor of
 two in the spread constant. Applying the already-proved finite repair
 argument gives the sparse-base existence statement of Lemma 4.1.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

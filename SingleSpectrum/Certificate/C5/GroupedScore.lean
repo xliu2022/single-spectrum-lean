@@ -3,11 +3,13 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Certificate.C5.TwoRootGrouping
-import SingleSpectrum.Certificate.C5.TwoRootKernel
-import SingleSpectrum.Certificate.C5.FastScore
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import SingleSpectrum.Certificate.C5.TwoRootGrouping
+public import SingleSpectrum.Certificate.C5.TwoRootKernel
+public import SingleSpectrum.Certificate.C5.FastScore
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.Fintype.BigOperators
 
 /-! # A score with 45 two-root evaluations
 
@@ -15,6 +17,8 @@ The zero-root and four-root terms retain the original 720 rows.  The two-root
 term uses exactly 45 canonical role tuples, with a proved multiplicity of 16.
 The final equality is valid for every twenty-bit graph code.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.C5Certificate
 open scoped BigOperators

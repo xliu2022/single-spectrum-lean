@@ -3,8 +3,10 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.TriangleRemoval
-import Mathlib.Combinatorics.Enumerative.DoubleCounting
+module
+
+public import SingleSpectrum.Hypergraph.TriangleRemoval
+public import Mathlib.Combinatorics.Enumerative.DoubleCounting
 
 /-! # Exact finite counts for triangle removal
 
@@ -12,6 +14,8 @@ These are deterministic identities for the actual residual graph. The
 drift identity is a double count over triangles and lost common neighbors;
 its intersection correction is the single triangle on the three vertices.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 

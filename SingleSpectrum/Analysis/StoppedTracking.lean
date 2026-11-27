@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Analysis.DiscreteTracking
+module
+
+public import SingleSpectrum.Analysis.DiscreteTracking
 
 /-!
 # A deterministic first-exit argument
@@ -13,6 +15,8 @@ past was good and whose coordinate errors remain below the threshold must
 itself be good. The proved discrete tracking bound then excludes a first
 failure. No random-process success assertion is built into the inputs.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum
 

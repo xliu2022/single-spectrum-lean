@@ -3,7 +3,9 @@ Copyright (c) 2026 Xizhi Liu. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Xizhi Liu
 -/
-import SingleSpectrum.Hypergraph.Sparsity
+module
+
+public import SingleSpectrum.Hypergraph.Sparsity
 
 /-!
 # Actual states of triangle removal
@@ -13,6 +15,8 @@ of the pairs not yet covered. An available triple uses three residual
 pairs, so adjoining it preserves codegree one and removes exactly three
 pairs. These are deterministic invariants of the actual finite process.
 -/
+
+@[expose] public section
 
 namespace SingleSpectrum.RGraph
 
