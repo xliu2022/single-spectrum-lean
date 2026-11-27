@@ -1,5 +1,5 @@
 {
-  "created_at_utc": "2026-11-27T15:02:40.028161+00:00",
+  "created_at_utc": "2026-11-27T15:04:46.117770+00:00",
   "kind": "verified formalization",
   "main_theorem_proved": true,
   "verification_passed": true,
@@ -19,11 +19,12 @@
   "mathlib_revision": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
   "comparator_config": "comparator.json",
   "source_sha256": {
+    ".github/workflows/palomar.yml": "0ecf89ba8060d6e6675b9d39847a46f2dbe66fbc07006862e733a2b370fad18c",
     ".github/workflows/verify.yml": "7ed841f97d360976880f5021ed59962824ad67318a9ca9a6382d7ab07b170fb8",
     ".gitignore": "7933f22f5e3874e66080a16fb7e4c86f7badc4488623a987c90ff3fe60f3ab89",
     "Challenge.lean": "ce7e854b582ee27db5c286dd0677c19e7daa24b74be1fdfae5bf61da5dc7803a",
     "LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
-    "README.md": "965946505f8d833d0f288facfd161a89c181581a2308cb80b47f747420f942e1",
+    "README.md": "3e2acc46031c545313bdcffa98156225985314981e9bf2e1b1358ed276e702f2",
     "SingleSpectrum.lean": "1309c639ef82924e27f483e438000c96af97b87e2eeaeee854f81fb24f71fc64",
     "SingleSpectrum/Analysis/BWeightBounds.lean": "9b4bc672343627c0a5df6fc1c0e30e4942487e95121dbc36171fbeae677ec8e4",
     "SingleSpectrum/Analysis/ColorThreshold.lean": "0e7cfb645aa2512852f955f56415c27856378f4977588df346246b75ce348dc8",

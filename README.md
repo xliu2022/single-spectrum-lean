@@ -20,6 +20,11 @@ The workflow builds the independent modules, audits the proof declarations,
 and runs Comparator with Lean and NanoDa. The run for a given commit supplies
 that revision's verification results.
 
+The [Palomar mechanical preflight](https://github.com/xliu2022/single-spectrum-lean/actions/workflows/palomar.yml)
+can also be run manually on a selected revision. It invokes the registry's
+pinned verifier with the standard runner profile and publishes its mechanical
+report as a GitHub Actions artifact.
+
 The [module-system verification report](verification/runs/20261127T145415.431697Z-24344/report.json)
 records all 319 commands succeeding against proof source
 [`868ea45`](https://github.com/xliu2022/single-spectrum-lean/commit/868ea45fb5906315a676530189003d37927e21fb).
