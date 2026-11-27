@@ -329,13 +329,13 @@ def run_verification(args: argparse.Namespace) -> int:
         run.report["actual_lean_version"] = version
         if not re.search(r"\bversion\s+" + re.escape(EXPECTED_LEAN_VERSION) + r"(?:\b|[,)])", version):
             raise VerificationError("Actual Lean executable does not match the pinned toolchain")
-        mathlib = ROOT / ".lake/packages/mathlib"
-        log = run.command(["git", "-C", str(mathlib), "rev-parse", "HEAD"], "mathlib-revision")
+        mathlib = ".lake/packages/mathlib"
+        log = run.command(["git", "-C", mathlib, "rev-parse", "HEAD"], "mathlib-revision")
         revision = log.read_text().strip()
         run.report["actual_mathlib_revision"] = revision
         if revision != EXPECTED_MATHLIB_REVISION:
             raise VerificationError("Actual Mathlib checkout does not match the pinned revision")
-        log = run.command(["git", "-C", str(mathlib), "status", "--porcelain", "--untracked-files=no"], "mathlib-status")
+        log = run.command(["git", "-C", mathlib, "status", "--porcelain", "--untracked-files=no"], "mathlib-status")
         if log.read_text().strip():
             raise VerificationError("The pinned Mathlib checkout has tracked modifications")
         run.report["status"] = "building"
