@@ -1,0 +1,12 @@
+import SingleSpectrum.Turan.JFree
+
+#check SingleSpectrum.RGraph.edge_pairNeighborhoodMass_sum_le_one
+#check SingleSpectrum.RGraph.three_mul_pairSecondMoment_le_polynomial
+#check SingleSpectrum.RGraph.polynomial_sq_le_pairSecondMoment
+#check SingleSpectrum.RGraph.polynomial_le_third_of_no_rootedJ_hom
+#check SingleSpectrum.RGraph.lagrangian_le_third_of_rootedJ_free
+#check SingleSpectrum.rootedJ_turanDensity_le_third
+
+#print axioms SingleSpectrum.RGraph.lagrangian_le_third_of_no_rootedJ_hom
+#print axioms SingleSpectrum.RGraph.lagrangian_le_third_of_rootedJ_free
+#print axioms SingleSpectrum.rootedJ_turanDensity_le_third

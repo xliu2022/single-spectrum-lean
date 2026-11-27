@@ -1,0 +1,56 @@
+SINGLE_SPECTRUM_AXIOM_AUDIT_PASS: 11269 declarations, 9333 theorems, 7515 private declarations, 312 project modules; only propext, Classical.choice, Quot.sound.
+SINGLE_SPECTRUM_AXIOM_AUDIT_START: imports are ready
+SINGLE_SPECTRUM_AXIOM_AUDIT_POPULATION: 379324 environment declarations, 312 project modules
+SINGLE_SPECTRUM_AXIOM_AUDIT_PROGRESS: 1000 project declarations checked
+SINGLE_SPECTRUM_AXIOM_AUDIT_PROGRESS: 2000 project declarations checked
+SINGLE_SPECTRUM_AXIOM_AUDIT_PROGRESS: 3000 project declarations checked
+SINGLE_SPECTRUM_AXIOM_AUDIT_PROGRESS: 4000 project declarations checked
+SINGLE_SPECTRUM_AXIOM_AUDIT_PROGRESS: 5000 project declarations checked
+SINGLE_SPECTRUM_AXIOM_AUDIT_PROGRESS: 6000 project declarations checked
+SINGLE_SPECTRUM_AXIOM_AUDIT_PROGRESS: 7000 project declarations checked
+SINGLE_SPECTRUM_AXIOM_AUDIT_PROGRESS: 8000 project declarations checked
+SINGLE_SPECTRUM_AXIOM_AUDIT_PROGRESS: 9000 project declarations checked
+SINGLE_SPECTRUM_AXIOM_AUDIT_PROGRESS: 10000 project declarations checked
+SINGLE_SPECTRUM_AXIOM_AUDIT_PROGRESS: 11000 project declarations checked
+'SingleSpectrum.three_uniform_interval_of_cubic_sequence_and_fivePart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleSpectrum.closed_set_interval_of_fivePart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.fivePartMap_eq_reducedFivePart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.cliqueProduct_card_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.legal_tightCyclePower_is_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.RGraph.tendsto_turanDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.RGraph.lagrangian_le_turanDensity_of_noHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.RGraph.turanDensity_eq_homAvoidingLagrangianSup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleSpectrum.RGraph.Hom.turanDensity_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.RGraph.turanDensity_blowUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.densityLagrangianBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.fourEdgeB_turanDensity_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.RGraph.IsOptimal.factorial_mul_vertexCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleSpectrum.RGraph.Sparse.cone_lagrangian_le_four_ninths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.RGraph.cone_optimal_base_weight_le_of_subgraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleSpectrum.RGraph.sSup_cone_addIsolates_lagrangian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.RGraph.majorityRecoveryHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.closedSingleTuranSpectrum_closedUnderFivePart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleSpectrum.RGraph.lagrangian_suspension_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.strictMonoOn_transferMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.paper_main_of_three_uniform_and_transfers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.C5Certificate.expected_codeScore_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.C5Certificate.finite_six_vertex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.tightFiveCycle_turanDensity_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.tightFiveCycle_turanDensity_lt_twelve_twentyFive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleSpectrum.triangle_removal_drift_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.eventually_triangle_process_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.partialSpreadExistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.sparseBaseExistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleSpectrum.paper_main' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+import SingleSpectrum.Turan.DensityBridge
+
+#check SingleSpectrum.RGraph.hom_iff_embedding_blowUp
+#check SingleSpectrum.relationDensity_pow_le_boxDensity
+#check SingleSpectrum.expect_tuple_noninjective_le
+#check SingleSpectrum.exists_injective_completeBox
+#check SingleSpectrum.RGraph.homDensity_pow_le_collision_of_free
+#check SingleSpectrum.RGraph.eventually_badSampleProbability_lt
+#check SingleSpectrum.RGraph.turanDensity_eq_homAvoidingLagrangianSup
+#check SingleSpectrum.RGraph.turanDensity_blowUp
+#check SingleSpectrum.densityLagrangianBridge
+
+#print axioms SingleSpectrum.relationDensity_pow_le_boxDensity
+#print axioms SingleSpectrum.exists_injective_completeBox
+#print axioms SingleSpectrum.RGraph.homDensity_pow_le_collision_of_free
+#print axioms SingleSpectrum.RGraph.turanDensity_eq_homAvoidingLagrangianSup
+#print axioms SingleSpectrum.RGraph.turanDensity_blowUp
+#print axioms SingleSpectrum.densityLagrangianBridge

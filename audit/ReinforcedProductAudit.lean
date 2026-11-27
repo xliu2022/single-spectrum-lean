@@ -1,0 +1,9 @@
+import SingleSpectrum.Turan.ReinforcedProduct
+
+#print axioms SingleSpectrum.GridLegalColoring.constant_of_cross_collision
+#print axioms SingleSpectrum.RGraph.legal_prod_depends_on_first_coordinate_of_surjective_column
+#print axioms SingleSpectrum.rainbow_polynomial_le_nonconstantTupleThreshold
+#print axioms SingleSpectrum.RGraph.exists_legal_column_reduction
+#print axioms SingleSpectrum.ReinforcedColoring.reduce_columns
+#print axioms SingleSpectrum.not_reinforcedAvoiding_pi_of_lagrangian_gt
+#print axioms SingleSpectrum.reinforcedAvoiding_highProductExclusion

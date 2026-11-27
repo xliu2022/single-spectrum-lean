@@ -1,0 +1,14 @@
+import SingleSpectrum.Analysis.IntervalFromSequence
+
+#check SingleSpectrum.fixedPoint_base
+#check SingleSpectrum.fivePartPolynomial_complete_square
+#check SingleSpectrum.fivePartPolynomial_weight_bounds
+#check SingleSpectrum.reducedFivePart_slope_bounds
+#check SingleSpectrum.tendsto_fixedPoint_spacing
+#check SingleSpectrum.closed_set_interval_of_reducedFivePart
+
+#print axioms SingleSpectrum.fixedPoint_base
+#print axioms SingleSpectrum.fivePartPolynomial_weight_bounds
+#print axioms SingleSpectrum.reducedFivePart_slope_bounds
+#print axioms SingleSpectrum.tendsto_fixedPoint_spacing
+#print axioms SingleSpectrum.closed_set_interval_of_reducedFivePart

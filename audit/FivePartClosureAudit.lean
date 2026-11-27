@@ -1,0 +1,9 @@
+import SingleSpectrum.Turan.FivePartClosure
+
+#print axioms SingleSpectrum.RGraph.no_cycle_hom_partitionSubstitution
+#print axioms SingleSpectrum.RGraph.polynomial_partitionSubstitution_tensor
+#print axioms SingleSpectrum.RGraph.cycleComponentsUniversal_of_full_support_optimal
+#print axioms SingleSpectrum.legal_finite_minimal_support_product_depends_on_one_coordinate
+#print axioms SingleSpectrum.fivePartAvoiding_highProductExclusion
+#print axioms SingleSpectrum.fivePartClass_lagrangian_supremum
+#print axioms SingleSpectrum.closedSingleTuranSpectrum_closedUnderFivePart

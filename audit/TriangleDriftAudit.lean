@@ -1,0 +1,12 @@
+import SingleSpectrum.Analysis.TriangleDriftBounds
+
+#check SingleSpectrum.triangle_count_lower_bound
+#check SingleSpectrum.triangle_count_approximation
+#check SingleSpectrum.triangle_deletion_count_approximation
+#check SingleSpectrum.triangle_removal_drift_estimate
+#check SingleSpectrum.triangle_removal_drift_bounds
+
+#print axioms SingleSpectrum.triangle_count_lower_bound
+#print axioms SingleSpectrum.triangle_count_approximation
+#print axioms SingleSpectrum.triangle_deletion_count_approximation
+#print axioms SingleSpectrum.triangle_removal_drift_estimate

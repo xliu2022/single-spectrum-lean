@@ -1,0 +1,15 @@
+import SingleSpectrum.Turan.FlagCertificate
+
+#check SingleSpectrum.QuadraticNonnegative.independent_samples
+#check SingleSpectrum.quadraticNonnegative_integer_gram
+#check SingleSpectrum.RGraph.sum_sampleWeight_rootedFlagScore_nonneg
+#check SingleSpectrum.RGraph.card_edges_samplePullback_perm
+#check SingleSpectrum.RGraph.sum_score_samplePullback_perm
+#check SingleSpectrum.RGraph.polynomial_le_of_sample_score_bound
+#check SingleSpectrum.RGraph.turanDensity_le_of_finite_score_certificate
+
+#print axioms SingleSpectrum.QuadraticNonnegative.independent_samples
+#print axioms SingleSpectrum.quadraticNonnegative_integer_gram
+#print axioms SingleSpectrum.RGraph.sum_sampleWeight_rootedFlagScore_nonneg
+#print axioms SingleSpectrum.RGraph.sum_score_samplePullback_perm
+#print axioms SingleSpectrum.RGraph.turanDensity_le_of_finite_score_certificate

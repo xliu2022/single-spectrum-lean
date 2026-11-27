@@ -1,0 +1,7 @@
+import SingleSpectrum.Combinatorics.MultiProductColoring
+
+#print axioms SingleSpectrum.legal_tightFiveCycle_constant_or_injective
+#print axioms SingleSpectrum.monochromatic_cycle_products_extend
+#print axioms SingleSpectrum.all_pi_cycle_copy_products_mono_implies_constant
+#print axioms SingleSpectrum.legal_pi_product_depends_on_one_coordinate
+#print axioms SingleSpectrum.RGraph.piInsertHom

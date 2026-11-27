@@ -1,0 +1,21 @@
+import SingleSpectrum.Turan.ConeClass
+import SingleSpectrum.Turan.FivePartClosure
+
+#check SingleSpectrum.RGraph.majorityRecoveryHom
+#check SingleSpectrum.RGraph.majorityRecoveryHom_leaf_witness
+#check SingleSpectrum.RGraph.hom_of_product_fourEdgeB
+#check SingleSpectrum.RGraph.exists_cone_hom_of_productB_fiber
+#check SingleSpectrum.RGraph.lagrangian_le_of_productB_fiber
+#check SingleSpectrum.RGraph.cone_noHom_pi_of_large
+#check SingleSpectrum.coneClass_lagrangian_supremum
+#check SingleSpectrum.coneClass_highProductExclusion
+#check SingleSpectrum.cone_value_mem_closedSingleTuranSpectrum
+
+#print axioms SingleSpectrum.RGraph.recovery_majority_columns_certificate
+#print axioms SingleSpectrum.RGraph.recovery_old_heads_certificate
+#print axioms SingleSpectrum.RGraph.majorityRecoveryHom
+#print axioms SingleSpectrum.RGraph.exists_cone_hom_of_productB_fiber
+#print axioms SingleSpectrum.RGraph.cone_noHom_pi_of_large
+#print axioms SingleSpectrum.coneClass_lagrangian_supremum
+#print axioms SingleSpectrum.coneClass_highProductExclusion
+#print axioms SingleSpectrum.cone_value_mem_closedSingleTuranSpectrum

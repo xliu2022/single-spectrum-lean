@@ -1,0 +1,16 @@
+import SingleSpectrum.Analysis.TriangleProcessParameters
+
+#check SingleSpectrum.triangleRemovalSteps_cast_lower
+#check SingleSpectrum.triangleRemovalSteps_le_sq
+#check SingleSpectrum.triangleRemovalDensity_bounds
+#check SingleSpectrum.triangleRemovalDensity_target_decrement
+#check SingleSpectrum.triangleChernoffParameter_small
+#check SingleSpectrum.triangle_chernoff_exponent
+#check SingleSpectrum.triangle_tracking_envelope_le
+#check SingleSpectrum.eventually_triangle_process_parameters
+
+#print axioms SingleSpectrum.triangleRemovalDensity_bounds
+#print axioms SingleSpectrum.triangleRemovalSteps_cast_lower
+#print axioms SingleSpectrum.triangle_tracking_envelope_le
+#print axioms SingleSpectrum.tendsto_triangle_process_failure_bound
+#print axioms SingleSpectrum.eventually_triangle_process_parameters

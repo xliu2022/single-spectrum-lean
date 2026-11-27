@@ -1,0 +1,20 @@
+import SingleSpectrum.Certificate.C5.DensityFromCertificate
+
+#check SingleSpectrum.C5Certificate.block0_nonnegative
+#check SingleSpectrum.C5Certificate.block1_nonnegative
+#check SingleSpectrum.C5Certificate.block2_nonnegative
+#check SingleSpectrum.C5Certificate.block3_nonnegative
+#check SingleSpectrum.C5Certificate.block4_nonnegative
+#check SingleSpectrum.C5Certificate.block5_nonnegative
+#check SingleSpectrum.C5Certificate.block6_nonnegative
+#check SingleSpectrum.C5Certificate.fourRootKernel_nonnegative
+#check SingleSpectrum.C5Certificate.localScore_encode_eq_rootedFlagScores
+#check SingleSpectrum.C5Certificate.expected_localScore_nonneg
+#check SingleSpectrum.C5Certificate.expected_codeScore_nonneg
+#check SingleSpectrum.C5Certificate.turanDensity_le_of_certifiedBound
+#check SingleSpectrum.C5Certificate.turanDensity_lt_twelve_twentyFive_of_certifiedBound
+
+#print axioms SingleSpectrum.C5Certificate.expected_localScore_nonneg
+#print axioms SingleSpectrum.C5Certificate.expected_codeScore_nonneg
+#print axioms SingleSpectrum.C5Certificate.turanDensity_le_of_certifiedBound
+#print axioms SingleSpectrum.C5Certificate.turanDensity_lt_twelve_twentyFive_of_certifiedBound

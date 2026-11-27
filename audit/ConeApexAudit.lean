@@ -1,0 +1,11 @@
+import SingleSpectrum.Combinatorics.ConeApex
+
+#check SingleSpectrum.RGraph.Hom.exists_apex_of_noHom_base
+#check SingleSpectrum.RGraph.rootedJ_cone_unique_apex_leaf
+#check SingleSpectrum.RGraph.cone_apex_preimage_agree
+#check SingleSpectrum.RGraph.cone_apex_leaf_fiber
+#check SingleSpectrum.RGraph.cone_apex_fiber_of_rootedJ_family
+#check SingleSpectrum.RGraph.cone_apex_fiber_rigidity
+
+#print axioms SingleSpectrum.RGraph.cone_apex_leaf_fiber
+#print axioms SingleSpectrum.RGraph.cone_apex_fiber_rigidity

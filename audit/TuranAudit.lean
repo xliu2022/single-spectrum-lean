@@ -1,0 +1,17 @@
+import SingleSpectrum.Turan.Spectrum
+import SingleSpectrum.Turan.LagrangianLowerBound
+
+#check SingleSpectrum.RGraph.extremalNumber_mul_pred_le
+#check SingleSpectrum.RGraph.tendsto_turanDensity
+#check SingleSpectrum.RGraph.turanDensity_lt_one
+#check SingleSpectrum.countable_singleTuranSpectrum
+#check SingleSpectrum.RGraph.lagrangian_le_turanDensity_of_noHom
+#check SingleSpectrum.RGraph.turanDensity_eq_homAvoidingLagrangianSup_of_twoCovered
+
+#print axioms SingleSpectrum.RGraph.antitoneOn_extremalDensity
+#print axioms SingleSpectrum.RGraph.tendsto_turanDensity
+#print axioms SingleSpectrum.RGraph.turanDensity_lt_one
+#print axioms SingleSpectrum.countable_singleTuranSpectrum
+#print axioms SingleSpectrum.RGraph.lagrangian_le_turanDensity_of_noHom
+#print axioms SingleSpectrum.RGraph.homAvoidingLagrangianSup_le_turanDensity
+#print axioms SingleSpectrum.RGraph.turanDensity_eq_homAvoidingLagrangianSup_of_twoCovered

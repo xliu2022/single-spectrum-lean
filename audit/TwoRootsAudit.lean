@@ -1,0 +1,14 @@
+import SingleSpectrum.Combinatorics.TwoRoots
+
+#check SingleSpectrum.RGraph.four_point_pair_triple_bound
+#check SingleSpectrum.RGraph.polynomial_add_le_one_of_pairTripleCompatible
+#check SingleSpectrum.RGraph.single_root_cubic_endpoints
+#check SingleSpectrum.RGraph.single_root_weighted_bound
+#check SingleSpectrum.RGraph.AllJRootsAt.lagrangian_le
+#check SingleSpectrum.RGraph.exists_rootedJ_homs_distinct_roots
+#check SingleSpectrum.RGraph.exists_rootedJ_embeddings_distinct_roots
+
+#print axioms SingleSpectrum.RGraph.four_point_pair_triple_bound
+#print axioms SingleSpectrum.RGraph.single_root_weighted_bound
+#print axioms SingleSpectrum.RGraph.exists_rootedJ_homs_distinct_roots
+#print axioms SingleSpectrum.RGraph.exists_rootedJ_embeddings_distinct_roots
